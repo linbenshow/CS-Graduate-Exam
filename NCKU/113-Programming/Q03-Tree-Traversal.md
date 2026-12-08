@@ -41,3 +41,15 @@ traversal 走訪；preorder 前序；inorder 中序；postorder 後序；level-o
 Preorder: A B D E C F G；Level-order: A B C D E F G。
 
 此例為對稱二元樹。延伸複習應測試不對稱樹、單一子節點的左右方向及遞迴分割，不能用字母順序推斷樹的形狀。
+
+## 進階變化題：不對稱二元樹
+
+Inorder: D B H E A C F G
+
+Postorder: D H E B G F C A
+
+根 A；B 為左子，C 為右子；B 的左右子為 D、E；E 的左子為 H；C 的右子為 F；F 的右子為 G。
+
+Preorder: A B D E H C F G；Level-order: A B C D E F H G。
+
+重點：單一子節點的左右方向由 inorder 判斷，不能只靠 preorder、postorder 或 level-order。局部 inorder H E、postorder H E 表示 H 是 E 的左子；inorder C F G、postorder G F C 表示 C 的右子為 F，F 的右子為 G。
