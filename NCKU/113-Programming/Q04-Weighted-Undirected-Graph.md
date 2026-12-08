@@ -17,3 +17,14 @@ When performing... 當執行…時；the next node to visit 下一個要走訪�
 
 ## 考點
 DFS stack/recursion，BFS queue，鄰接串列 O(V+E)，皆不以權重決定一般走訪順序。Kruskal O(E log E)，生成樹連通無環且有 V−1 條邊。
+
+## 自編變化題解法與英文閱讀
+
+圖：AB8 AC3 BD7 CD5 DE6 BE2 CF4 EF1。
+1. Degree(D)=3（B、C、E）。
+2. DFS 前綴 A B D C 合法；can C be the next node to visit after visiting A, B, and D? 問走訪 ABD 之後下一個是否可以是 C，並非 C 走訪 ABD。
+3. BFS 從 A 出發，B、C 距離1，D、E、F 距離2，因此 D 不可早於 C。can D be visited before C? 為被動語態，問 D 是否可在 C 之前被走訪。
+4. 最大生成樹選 AB、BD、DE、CD、CF，總成本 30。仍須驗證不成環且包含所有頂點。
+5. 生成樹邊數 V−1=5。resultant 表最終產生的；How many edges are there in ...? 問範圍內有多少條邊。
+
+英文補充：can + 主詞 + be + 過去分詞 為帶情態助動詞的被動問句；after/before 表事件先後。to visit 修飾 node，visit 的執行者是搜尋程序，不是被走訪的頂點。
