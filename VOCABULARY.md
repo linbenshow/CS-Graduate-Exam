@@ -266,3 +266,37 @@
 |execute|執行|成大113 Q03 英文補充|
 |recipient|接受者|成大113 Q03 英文補充|
 |instruction|指令|成大113 Q03 英文補充|
+|weighted|加權的|成大113 Q04|
+|undirected|無向的|成大113 Q04|
+|directed|有向的|成大113 Q04|
+|graph|圖|成大113 Q04|
+|vertex|頂點|成大113 Q04|
+|vertices|頂點（複數）|成大113 Q04|
+|edge|邊|成大113 Q04|
+|weight|權重|成大113 Q04|
+|adjacent|相鄰的|成大113 Q04|
+|breadth|廣度|成大113 Q04|
+|perform|執行、進行|成大113 Q04|
+|visit|走訪|成大113 Q04|
+|statement|敘述|成大113 Q04|
+|generate|產生|成大113 Q04|
+|cost|成本|成大113 Q04|
+|spanning tree|生成樹|成大113 Q04|
+|resultant|最終產生的|成大113 Q04|
+|degree|度數|成大113 Q04|
+|path|路徑|成大113 Q04|
+|cycle|環|成大113 Q04|
+|connected|連通的|成大113 Q04|
+|acyclic|無環的|成大113 Q04|
+|descending order|遞減順序|成大113 Q04|
+|ascending order|遞增順序|成大113 Q04|
+|depth-first search|深度優先搜尋|成大113 Q04|
+|breadth-first search|廣度優先搜尋|成大113 Q04|
+|backtracking|回溯|成大113 Q04|
+|can be|可能是|成大113 Q04|
+|must be|必須是|成大113 Q04|
+|after visiting|在走訪之後|成大113 Q04|
+|when performing|當執行時|成大113 Q04|
+|greedy algorithm|貪婪演算法|成大113 Q04|
+|maximum cost spanning tree|最大成本生成樹|成大113 Q04|
+|minimum cost spanning tree|最小成本生成樹|成大113 Q04|
