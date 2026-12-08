@@ -31,3 +31,13 @@ Preorder 根左右；Inorder 左根右；Postorder 左右根；Level-order 逐�
 
 ## 單字
 traversal 走訪；preorder 前序；inorder 中序；postorder 後序；level-order 層序；prefix 前序形式；infix 中序形式；postfix 後序形式；reconstruct 重建；recursive 遞迴的；leaf node 葉節點；pattern 模式；result 結果。
+
+## 變化題：基本二元樹
+
+- Postorder: D E B F G C A
+- Inorder: D B E A F C G
+
+解法：根 A；左子樹根 B，左右子 D、E；右子樹根 C，左右子 F、G。
+Preorder: A B D E C F G；Level-order: A B C D E F G。
+
+此例為對稱二元樹。延伸複習應測試不對稱樹、單一子節點的左右方向及遞迴分割，不能用字母順序推斷樹的形狀。
