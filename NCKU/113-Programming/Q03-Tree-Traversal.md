@@ -78,3 +78,10 @@ What is the time complexity of inserting a node into a binary search tree? = 將
 - the cost of inserting an element into a heap：將元素插入堆積的成本。element 為元素，node 為節點，key 為鍵值。
 - searching for a key in a linked list：在鏈結串列中搜尋鍵值。linked list 不是 array（陣列）。
 - delete a node from a BST：從二元搜尋樹刪除節點；insert an element into a heap：將元素插入堆積；allocate memory to a program：將記憶體配置給程式。注意 from、into、to 的不同關係。
+
+## 英文補充：SVO 與比較句型
+
+- Which process allocates memory to a program? = 哪個行程將記憶體配置給程式？Which process 是主詞、allocates 是動詞、memory 是受詞、to a program 是接受對象。此處只分析英文語意，非 OS 記憶體配置架構的技術斷言。
+- What is the difference between a process and a thread? = 行程與執行緒之間有什麼差異？difference 為名詞；different 為形容詞；differ 為動詞。between A and B 為整組比較結構。
+- Compare A with B = 比較 A 與 B；How does A differ from B? = A 與 B 有何不同？
+- Replace A with B = 用 B 取代 A。讀題時先找主詞、動詞、受詞，再判斷介系詞所指的來源、目的地或接受者。
