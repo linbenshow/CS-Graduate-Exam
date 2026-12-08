@@ -53,3 +53,11 @@ Postorder: D H E B G F C A
 Preorder: A B D E H C F G；Level-order: A B C D E F H G。
 
 重點：單一子節點的左右方向由 inorder 判斷，不能只靠 preorder、postorder 或 level-order。局部 inorder H E、postorder H E 表示 H 是 E 的左子；inorder C F G、postorder G F C 表示 C 的右子為 F，F 的右子為 G。
+
+## 英文讀題文法：of 與選擇問句
+
+A of B 通常翻成 B 的 A。Is H the left or right child of E? = H 是 E 的左子節點還是右子節點？H 是主詞，E 是參照的父節點；left or right 是要求選擇的方向。The height of the left subtree of A = A 的左子樹的高度。
+
+比較：Is A the parent of B? 問 A 是否為 B 的父節點；Is A the child of B? 問 A 是否為 B 的子節點。What is the parent of A? 問 A 的父節點是誰。Which node is the right child of A? 問哪個節點是 A 的右子節點。
+
+教學應區分英文題意誤讀與資料結構觀念錯誤；可先要求翻譯問句，再獨立解題，不以選項錯誤直接推定樹圖錯誤。
