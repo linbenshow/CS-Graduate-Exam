@@ -71,3 +71,10 @@ What is the parent of the right child of A? = A 的右子節點的父節點是�
 What is the time complexity of inserting a node into a binary search tree? = 將一個節點插入二元搜尋樹的時間複雜度是多少？of 為介系詞，可接名詞或動名詞。inserting a node into a binary search tree 是名詞性結構，修飾 time complexity。insert/inserting/insertion 分別為動詞、ing 形式及名詞。into 表示進入的目的地。time complexity 與 space complexity 分別是時間與空間複雜度。
 
 注意 height 的定義可能採邊數或節點數，依題目約定。
+
+## 英文補充：一字多義與資料結構術語
+
+- the process of allocating memory to a program：將記憶體配置給程式的過程。process 在此為過程；OS 中可指行程，作動詞則為處理；thread 為執行緒。program 為程式，project 為專案。
+- the cost of inserting an element into a heap：將元素插入堆積的成本。element 為元素，node 為節點，key 為鍵值。
+- searching for a key in a linked list：在鏈結串列中搜尋鍵值。linked list 不是 array（陣列）。
+- delete a node from a BST：從二元搜尋樹刪除節點；insert an element into a heap：將元素插入堆積；allocate memory to a program：將記憶體配置給程式。注意 from、into、to 的不同關係。
