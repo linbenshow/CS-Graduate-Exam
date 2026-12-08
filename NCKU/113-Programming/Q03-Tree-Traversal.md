@@ -61,3 +61,7 @@ A of B 通常翻成 B 的 A。Is H the left or right child of E? = H 是 E 的�
 比較：Is A the parent of B? 問 A 是否為 B 的父節點；Is A the child of B? 問 A 是否為 B 的子節點。What is the parent of A? 問 A 的父節點是誰。Which node is the right child of A? 問哪個節點是 A 的右子節點。
 
 教學應區分英文題意誤讀與資料結構觀念錯誤；可先要求翻譯問句，再獨立解題，不以選項錯誤直接推定樹圖錯誤。
+
+## 英文補充：巢狀修飾與 leaf/left
+
+What is the parent of the right child of A? = A 的右子節點的父節點是誰？可類比 parent(rightChild(A))，由內向外理解；若右子存在，結果為 A。What is the number of leaf nodes in the right subtree of C? = C 的右子樹中有多少葉節點？leaf 是葉，leaf node 是沒有子節點的節點；left 是左，left child 是左子節點。number of 表數量，in 表所在範圍。翻譯時先找所求核心名詞，再處理 of/in 修飾。
