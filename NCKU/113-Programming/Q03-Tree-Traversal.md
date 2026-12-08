@@ -1,0 +1,33 @@
+# Q03 Tree Traversal 樹的走訪
+
+來源：[成大113官方原卷](https://exam.lib.ncku.edu.tw/exam/EC24_113_2.pdf)，印刷第2頁，已檢視原卷。以下為題意整理與推導，非官方解答。
+
+## 題意
+給定 postfix: Z P C L Y K S W R Q；infix: Z Y P L C Q K R W S。求 (i) level-order (ii) preorder。
+
+## 觀念
+Preorder 根左右；Inorder 左根右；Postorder 左右根；Level-order 逐層由左至右（Queue/BFS）。後序最後一項是根，中序以根分割左右子樹，再依子樹節點數切分後序並遞迴。
+
+## 還原
+根 Q。左 inorder Z Y P L C，postorder Z P C L Y；右 inorder K R W S，postorder K S W R。左根 Y，左子 Z，右子 L（左 P、右 C）；右根 R，左 K，右 W（右 S）。
+
+```text
+        Q
+      /   \
+     Y     R
+    / \   / \
+   Z   L K   W
+      / \     \
+     P   C     S
+```
+
+## 答案（程式驗算）
+(i) B: Q, Y, R, Z, L, K, W, P, C, S
+
+(ii) A: Q, Y, Z, L, P, C, R, K, W, S
+
+## 陷阱
+此題非 BST，不可按字母大小決定左右。後序最後一個才是根。節點鍵互異時中序加後序可唯一還原；單一走訪一般不足。重建可用索引映射達 O(n)，額外遞迴堆疊 O(h)。
+
+## 單字
+traversal 走訪；preorder 前序；inorder 中序；postorder 後序；level-order 層序；prefix 前序形式；infix 中序形式；postfix 後序形式；reconstruct 重建；recursive 遞迴的；leaf node 葉節點；pattern 模式；result 結果。
