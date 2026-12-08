@@ -63,3 +63,23 @@
 |allocating|配置（ing 形式）|Q03 英文補充|
 |allocation|配置（名詞）|Q03 英文補充|
 |gerund|動名詞|Q03 英文補充|
+|element|元素|Q03 英文補充|
+|value|數值、資料值|Q03 英文補充|
+|index|索引|Q03 英文補充|
+|process|過程；行程；處理（動詞）|Q03 英文補充|
+|thread|執行緒|Q03 英文補充|
+|program|程式|Q03 英文補充|
+|project|專案|Q03 英文補充|
+|procedure|程序、步驟|Q03 英文補充|
+|processor|處理器|Q03 英文補充|
+|processing|處理|Q03 英文補充|
+|link|連結|Q03 英文補充|
+|linked|已連結的|Q03 英文補充|
+|list|串列、清單|Q03 英文補充|
+|linked list|鏈結串列|Q03 英文補充|
+|singly linked list|單向鏈結串列|Q03 英文補充|
+|doubly linked list|雙向鏈結串列|Q03 英文補充|
+|array|陣列|Q03 英文補充|
+|pointer|指標|Q03 英文補充|
+|from|從……|Q03 英文補充|
+|search for|搜尋、尋找|Q03 英文補充|
