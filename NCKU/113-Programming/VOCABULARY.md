@@ -83,3 +83,20 @@
 |pointer|指標|Q03 英文補充|
 |from|從……|Q03 英文補充|
 |search for|搜尋、尋找|Q03 英文補充|
+|subject|主詞|Q03 英文補充|
+|verb|動詞|Q03 英文補充|
+|object|受詞；物件（依情境）|Q03 英文補充|
+|differ|不同、有差異|Q03 英文補充|
+|different|不同的|Q03 英文補充|
+|difference|差異|Q03 英文補充|
+|differently|以不同的方式|Q03 英文補充|
+|same|相同的|Q03 英文補充|
+|similar|相似的|Q03 英文補充|
+|similarity|相似之處|Q03 英文補充|
+|between|在……之間|Q03 英文補充|
+|compare|比較|Q03 英文補充|
+|comparison|比較|Q03 英文補充|
+|difference between A and B|A 與 B 之間的差異|Q03 英文補充|
+|differ from|與……不同|Q03 英文補充|
+|allocate A to B|將 A 配置給 B|Q03 英文補充|
+|replace A with B|用 B 取代 A|Q03 英文補充|
