@@ -65,3 +65,9 @@ A of B 通常翻成 B 的 A。Is H the left or right child of E? = H 是 E 的�
 ## 英文補充：巢狀修飾與 leaf/left
 
 What is the parent of the right child of A? = A 的右子節點的父節點是誰？可類比 parent(rightChild(A))，由內向外理解；若右子存在，結果為 A。What is the number of leaf nodes in the right subtree of C? = C 的右子樹中有多少葉節點？leaf 是葉，leaf node 是沒有子節點的節點；left 是左，left child 是左子節點。number of 表數量，in 表所在範圍。翻譯時先找所求核心名詞，再處理 of/in 修飾。
+
+## 英文補充：of + V-ing
+
+What is the time complexity of inserting a node into a binary search tree? = 將一個節點插入二元搜尋樹的時間複雜度是多少？of 為介系詞，可接名詞或動名詞。inserting a node into a binary search tree 是名詞性結構，修飾 time complexity。insert/inserting/insertion 分別為動詞、ing 形式及名詞。into 表示進入的目的地。time complexity 與 space complexity 分別是時間與空間複雜度。
+
+注意 height 的定義可能採邊數或節點數，依題目約定。
