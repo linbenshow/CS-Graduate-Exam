@@ -44,3 +44,22 @@
 |given|給定|Q03|
 |left subtree|左子樹|Q03|
 |right subtree|右子樹|Q03|
+|complex|複雜的|Q03 英文補充|
+|complexity|複雜度|Q03 英文補充|
+|time complexity|時間複雜度|Q03 英文補充|
+|space complexity|空間複雜度|Q03 英文補充|
+|inserting|插入（動名詞形式）|Q03 英文補充|
+|insertion|插入（名詞）|Q03 英文補充|
+|into|進入、到…之中|Q03 英文補充|
+|deleting|刪除（ing 形式）|Q03 英文補充|
+|deletion|刪除（名詞）|Q03 英文補充|
+|searching|搜尋（ing 形式）|Q03 英文補充|
+|sorting|排序|Q03 英文補充|
+|traverse|走訪|Q03 英文補充|
+|traversing|走訪（ing 形式）|Q03 英文補充|
+|computing|計算|Q03 英文補充|
+|computation|計算（名詞）|Q03 英文補充|
+|allocate|配置|Q03 英文補充|
+|allocating|配置（ing 形式）|Q03 英文補充|
+|allocation|配置（名詞）|Q03 英文補充|
+|gerund|動名詞|Q03 英文補充|
