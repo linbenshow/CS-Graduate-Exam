@@ -75,7 +75,7 @@
 |processing|處理|Q03 英文補充|
 |link|連結|Q03 英文補充|
 |linked|已連結的|Q03 英文補充|
-|list|串列、清單|Q03 英文補充|
+|list|列舉（動詞）；串列、清單（名詞）|Q03 英文補充|
 |linked list|鏈結串列|Q03 英文補充|
 |singly linked list|單向鏈結串列|Q03 英文補充|
 |doubly linked list|雙向鏈結串列|Q03 英文補充|
@@ -100,3 +100,16 @@
 |differ from|與……不同|Q03 英文補充|
 |allocate A to B|將 A 配置給 B|Q03 英文補充|
 |replace A with B|用 B 取代 A|Q03 英文補充|
+|describe|描述|Q03 英文補充|
+|explain|解釋|Q03 英文補充|
+|define|定義|Q03 英文補充|
+|calculate|計算|Q03 英文補充|
+|prove|證明|Q03 英文補充|
+|derive|推導|Q03 英文補充|
+|illustrate|圖解、舉例說明|Q03 英文補充|
+|justify|說明理由、論證|Q03 英文補充|
+|implement|實作|Q03 英文補充|
+|component|元件|Q03 英文補充|
+|execute|執行|Q03 英文補充|
+|recipient|接受者|Q03 英文補充|
+|instruction|指令|Q03 英文補充|
