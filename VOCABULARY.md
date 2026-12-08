@@ -216,3 +216,23 @@
 |allocate|配置|成大113 Q03 英文補充|
 |allocating|配置（ing 形式）|成大113 Q03 英文補充|
 |gerund|動名詞|成大113 Q03 英文補充|
+|element|元素|成大113 Q03 英文補充|
+|value|數值、資料值|成大113 Q03 英文補充|
+|index|索引|成大113 Q03 英文補充|
+|process|過程；行程；處理（動詞）|成大113 Q03 英文補充|
+|thread|執行緒|成大113 Q03 英文補充|
+|program|程式|成大113 Q03 英文補充|
+|project|專案|成大113 Q03 英文補充|
+|procedure|程序、步驟|成大113 Q03 英文補充|
+|processor|處理器|成大113 Q03 英文補充|
+|processing|處理|成大113 Q03 英文補充|
+|link|連結|成大113 Q03 英文補充|
+|linked|已連結的|成大113 Q03 英文補充|
+|list|串列、清單|成大113 Q03 英文補充|
+|linked list|鏈結串列|成大113 Q03 英文補充|
+|singly linked list|單向鏈結串列|成大113 Q03 英文補充|
+|doubly linked list|雙向鏈結串列|成大113 Q03 英文補充|
+|array|陣列|成大113 Q03 英文補充|
+|pointer|指標|成大113 Q03 英文補充|
+|from|從……|成大113 Q03 英文補充|
+|search for|搜尋、尋找|成大113 Q03 英文補充|
