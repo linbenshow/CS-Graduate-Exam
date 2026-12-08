@@ -181,3 +181,20 @@
 |containing|包含|成大113 Q01–02|
 |final position|最終位置|成大113 Q02|
 |restore|恢復|成大113 Q02|
+|traversal|走訪|成大113 Q03|
+|preorder traversal|前序走訪|成大113 Q03|
+|inorder traversal|中序走訪|成大113 Q03|
+|postorder traversal|後序走訪|成大113 Q03|
+|level-order traversal|層序走訪|成大113 Q03|
+|prefix|前序形式|成大113 Q03|
+|infix|中序形式|成大113 Q03|
+|postfix|後序形式|成大113 Q03|
+|reconstruct|重建|成大113 Q03|
+|recursive|遞迴的|成大113 Q03|
+|leaf node|葉節點|成大113 Q03|
+|pattern|模式|成大113 Q03|
+|result|結果|成大113 Q03|
+|binary tree|二元樹|成大113 Q03|
+|given|給定|成大113 Q03|
+|left subtree|左子樹|成大113 Q03|
+|right subtree|右子樹|成大113 Q03|
