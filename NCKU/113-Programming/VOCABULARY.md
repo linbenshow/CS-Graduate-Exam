@@ -113,3 +113,41 @@
 |execute|執行|Q03 英文補充|
 |recipient|接受者|Q03 英文補充|
 |instruction|指令|Q03 英文補充|
+|weighted|加權的|Q04|
+|undirected|無向的|Q04|
+|directed|有向的|Q04|
+|graph|圖|Q04|
+|vertex|頂點|Q04|
+|vertices|頂點（複數）|Q04|
+|edge|邊|Q04|
+|weight|權重|Q04|
+|adjacent|相鄰的|Q04|
+|depth|深度|Q04|
+|breadth|廣度|Q04|
+|perform|執行、進行|Q04|
+|visit|走訪|Q04|
+|statement|敘述|Q04|
+|correct|正確的|Q04|
+|generate|產生|Q04|
+|maximum|最大|Q04|
+|minimum|最小|Q04|
+|cost|成本|Q04|
+|spanning tree|生成樹|Q04|
+|resultant|最終產生的|Q04|
+|degree|度數|Q04|
+|path|路徑|Q04|
+|cycle|環|Q04|
+|connected|連通的|Q04|
+|acyclic|無環的|Q04|
+|descending order|遞減順序|Q04|
+|ascending order|遞增順序|Q04|
+|depth-first search|深度優先搜尋|Q04|
+|breadth-first search|廣度優先搜尋|Q04|
+|backtracking|回溯|Q04|
+|can be|可能是|Q04|
+|must be|必須是|Q04|
+|after visiting|在走訪之後|Q04|
+|when performing|當執行時|Q04|
+|greedy algorithm|貪婪演算法|Q04|
+|maximum cost spanning tree|最大成本生成樹|Q04|
+|minimum cost spanning tree|最小成本生成樹|Q04|
