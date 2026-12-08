@@ -85,3 +85,12 @@ What is the time complexity of inserting a node into a binary search tree? = 將
 - What is the difference between a process and a thread? = 行程與執行緒之間有什麼差異？difference 為名詞；different 為形容詞；differ 為動詞。between A and B 為整組比較結構。
 - Compare A with B = 比較 A 與 B；How does A differ from B? = A 與 B 有何不同？
 - Replace A with B = 用 B 取代 A。讀題時先找主詞、動詞、受詞，再判斷介系詞所指的來源、目的地或接受者。
+
+## 英文補充：修飾對象與考試指令
+
+- Which component executes the instructions of a program? = 哪個元件執行一個程式的指令？of a program 修飾 instructions，而非 component。
+- Describe the process of deleting the root of a max heap. = 請描述刪除最大堆積根節點的過程。Describe 為祈使句指令；不是 What is 問句。回答需敘述操作步驟。
+- The operating system allocates memory to each process. = 作業系統將記憶體配置給每個行程。
+- How does a linked list differ from an array? = 鏈結串列與陣列有何不同？與 What is the difference between a linked list and an array? 的核心問題相同。
+
+常見考試指令：describe 描述、explain 解釋原因或原理、define 定義、compare 比較、calculate 計算、determine 求出或判定、list 列舉、prove 證明、derive 推導、illustrate 圖解或舉例、justify 說明理由、implement 實作。
