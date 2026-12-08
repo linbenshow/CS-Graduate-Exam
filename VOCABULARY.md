@@ -1,0 +1,159 @@
+# 資工考試累積單字集
+
+|英文|中文|來源|
+|---|---|---|
+|address space|位址空間|中興115 Q15|
+|allocation|已配置資源|中興115 Q8|
+|AMAT|平均記憶體存取時間|中興115 Q5|
+|arrival time|到達時間|中興115 Q14|
+|associated|相關|中興115 通用讀題|
+|assume|假設|中興115 通用讀題|
+|at least|至少|中興115 通用讀題|
+|at most|至多|中興115 Q15|
+|available|可用資源|中興115 Q8|
+|average|平均|中興115 通用讀題|
+|bare-metal|裸機型|中興115 Q12|
+|Belady anomaly|貝萊迪異常|中興115 Q9|
+|bottleneck|瓶頸|中興115 Q19|
+|branch misprediction|分支預測錯誤|中興115 Q1|
+|bypass|繞過|中興115 Q18|
+|byte-addressable|位元組定址|中興115 Q15|
+|bytecode|位元組碼|中興115 Q12|
+|cache|快取|中興115 Q5|
+|cache coherence|快取同調|中興115 Q6|
+|child process|子行程|中興115 Q13|
+|circular wait|循環等待|中興115 Q8|
+|compute|計算|中興115 通用讀題|
+|consider|考慮|中興115 通用讀題|
+|consisting of|由…組成|中興115 通用讀題|
+|container|容器|中興115 Q12|
+|context switch|情境切換|中興115 Q7|
+|copy-on-write|寫入時複製|中興115 Q11|
+|correct|正確|中興115 通用讀題|
+|CPI|每指令週期數|中興115 Q3|
+|CPU burst|CPU執行區段|中興115 Q14|
+|cycle time|時脈週期時間|中興115 Q1|
+|data consistency|資料一致性|中興115 Q18|
+|deadlock|死結|中興115 Q8|
+|decimal place|小數位數|中興115 Q17|
+|demand paging|需求分頁|中興115 Q17|
+|dependent|相依的|中興115 Q19|
+|depth|深度|中興115 Q1|
+|determine|求出|中興115 通用讀題|
+|dirty bit|修改位元|中興115 Q11|
+|double|加倍|中興115 通用讀題|
+|each|每一個|中興115 Q19|
+|effective access time|有效存取時間|中興115 Q16|
+|evict|淘汰|中興115 Q18|
+|exactly|恰好|中興115 通用讀題|
+|exceed|超過|中興115 通用讀題|
+|exclusive|獨占|中興115 Q6|
+|exec|替換程式映像|中興115 Q13|
+|FIFO|先進先出|中興115 Q9|
+|following|下列|中興115 通用讀題|
+|fork|建立子行程|中興115 Q13|
+|forwarding|轉送|中興115 Q1|
+|frame|頁框|中興115 Q15|
+|greater than|大於|中興115 通用讀題|
+|hit rate|命中率|中興115 Q5|
+|hit ratio|命中率|中興115 Q16|
+|hold and wait|占有且等待|中興115 Q8|
+|hosted|寄宿型|中興115 Q12|
+|hypervisor|虛擬機器監控器|中興115 Q12|
+|including|包含|中興115 通用讀題|
+|incorrect|錯誤|中興115 通用讀題|
+|increase|增加|中興115 通用讀題|
+|incur|產生|中興115 通用讀題|
+|independent|獨立的|中興115 Q19|
+|instruction fetch|指令擷取|中興115 Q2|
+|instruction-level parallelism|指令層級平行性|中興115 Q19|
+|invalid|無效|中興115 Q6|
+|inverted page table|反向頁表|中興115 Q10|
+|IPC|每週期指令數|中興115 Q3|
+|isolation|隔離|中興115 Q11|
+|issue width|發射寬度|中興115 Q19|
+|JVM|Java虛擬機器|中興115 Q12|
+|kernel|核心|中興115 Q7|
+|latency|延遲|中興115 Q3|
+|less than|小於|中興115 Q16|
+|LFU|最不經常使用|中興115 Q9|
+|LRU|最近最少使用|中興115 Q9|
+|maximum|最大值|中興115 Q15|
+|memory port|記憶體埠|中興115 Q2|
+|millisecond|毫秒|中興115 Q17|
+|minimum|最小值|中興115 通用讀題|
+|miss penalty|未命中代價|中興115 Q5|
+|miss ratio|未命中率|中興115 Q16|
+|MMU|記憶體管理單元|中興115 Q10|
+|mode switch|模式切換|中興115 Q7|
+|modified|已修改|中興115 Q6|
+|mutual exclusion|互斥|中興115 Q8|
+|nanosecond|奈秒|中興115 Q17|
+|need|剩餘需求|中興115 Q8|
+|no less than|不低於|中興115 通用讀題|
+|no more than|不超過|中興115 通用讀題|
+|no preemption|不可搶占|中興115 Q8|
+|no write allocate|不寫入配置|中興115 Q18|
+|none of the above|以上皆非|中興115 通用讀題|
+|offset|偏移量|中興115 Q10|
+|one-level paging|單層分頁|中興115 Q16|
+|operand|運算元|中興115 Q4|
+|OPT|最佳置換|中興115 Q9|
+|out-of-order execution|亂序執行|中興115 Q4|
+|overhead|額外成本|中興115 通用讀題|
+|page|頁面|中興115 Q15|
+|page fault|缺頁|中興115 Q17|
+|page replacement|頁面置換|中興115 Q9|
+|page size|頁面大小|中興115 Q15|
+|page table|頁表|中興115 Q10|
+|parent process|父行程|中興115 Q13|
+|penalty|額外代價|中興115 Q19|
+|physical address|實體位址|中興115 Q10|
+|pipeline|管線|中興115 Q1|
+|preemption|搶占|中興115 Q14|
+|process tree|行程樹|中興115 Q13|
+|protection|保護|中興115 Q11|
+|provide|提供|中興115 通用讀題|
+|PTE|頁表項目|中興115 Q10|
+|RAW|寫後讀|中興115 Q4|
+|reduce|降低|中興115 通用讀題|
+|reference string|參考字串|中興115 Q9|
+|register renaming|暫存器重新命名|中興115 Q4|
+|remaining|剩餘的|中興115 Q19|
+|reorder buffer|重排序緩衝器|中興115 Q4|
+|required|所需|中興115 通用讀題|
+|reservation station|保留站|中興115 Q4|
+|respectively|分別地|中興115 Q16|
+|response time|回應時間|中興115 Q14|
+|round|四捨五入|中興115 通用讀題|
+|round robin|循環排程|中興115 Q14|
+|safe sequence|安全序列|中興115 Q8|
+|service time|服務時間|中興115 Q17|
+|shared|共享|中興115 Q6|
+|spatial locality|空間區域性|中興115 Q5|
+|stall|停滯|中興115 Q2|
+|structural hazard|結構冒險|中興115 Q2|
+|sum|總和|中興115 通用讀題|
+|superscalar|超純量|中興115 Q19|
+|suppose|假設|中興115 通用讀題|
+|system call|系統呼叫|中興115 Q7|
+|temporal locality|時間區域性|中興115 Q5|
+|thrashing|顛簸現象|中興115 Q17|
+|throughput|吞吐量|中興115 Q3|
+|time quantum|時間片|中興115 Q14|
+|TLB|轉譯後備緩衝器|中興115 Q11|
+|turnaround time|周轉時間|中興115 Q14|
+|unsafe state|不安全狀態|中興115 Q8|
+|user mode|使用者模式|中興115 Q7|
+|valid bit|有效位元|中興115 Q11|
+|VFS|虛擬檔案系統|中興115 Q12|
+|virtual address|虛擬位址|中興115 Q10|
+|virtual machine|虛擬機器|中興115 Q12|
+|waiting time|等待時間|中興115 Q14|
+|WAR|讀後寫|中興115 Q4|
+|WAW|寫後寫|中興115 Q4|
+|working set|工作集合|中興115 Q17|
+|write allocate|寫入配置|中興115 Q18|
+|write back|寫回法|中興115 Q18|
+|write buffer|寫入緩衝器|中興115 Q18|
+|write through|直寫法|中興115 Q18|
