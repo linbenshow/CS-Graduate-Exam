@@ -4,6 +4,7 @@
 
 - [Q01 BST](Q01-BST.md)
 - [Q02 Heap](Q02-Heap.md)
+- [Q03 Tree Traversal](Q03-Tree-Traversal.md)
 - [本卷單字](VOCABULARY.md)
 
-目前講解至 Q02，延伸練習待作答；尚未判定熟練度。
+目前講解至 Q03。
