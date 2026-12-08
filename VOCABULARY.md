@@ -228,7 +228,7 @@
 |processing|處理|成大113 Q03 英文補充|
 |link|連結|成大113 Q03 英文補充|
 |linked|已連結的|成大113 Q03 英文補充|
-|list|串列、清單|成大113 Q03 英文補充|
+|list|列舉（動詞）；串列、清單（名詞）|成大113 Q03 英文補充|
 |linked list|鏈結串列|成大113 Q03 英文補充|
 |singly linked list|單向鏈結串列|成大113 Q03 英文補充|
 |doubly linked list|雙向鏈結串列|成大113 Q03 英文補充|
@@ -253,3 +253,16 @@
 |differ from|與……不同|成大113 Q03 英文補充|
 |allocate A to B|將 A 配置給 B|成大113 Q03 英文補充|
 |replace A with B|用 B 取代 A|成大113 Q03 英文補充|
+|describe|描述|成大113 Q03 英文補充|
+|explain|解釋|成大113 Q03 英文補充|
+|define|定義|成大113 Q03 英文補充|
+|calculate|計算|成大113 Q03 英文補充|
+|prove|證明|成大113 Q03 英文補充|
+|derive|推導|成大113 Q03 英文補充|
+|illustrate|圖解、舉例說明|成大113 Q03 英文補充|
+|justify|說明理由、論證|成大113 Q03 英文補充|
+|implement|實作|成大113 Q03 英文補充|
+|component|元件|成大113 Q03 英文補充|
+|execute|執行|成大113 Q03 英文補充|
+|recipient|接受者|成大113 Q03 英文補充|
+|instruction|指令|成大113 Q03 英文補充|
