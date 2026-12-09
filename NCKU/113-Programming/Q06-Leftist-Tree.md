@@ -21,3 +21,9 @@ After deleting... 操作完成後；the node containing 15 = the node that conta
 初始樹 3(6(9(14,16),12),5(8,-))，根層級1，s(NULL)=0，相等不交換。Delete Min 後 merge(5,6)：5 的右子樹為 NULL，因此 merge(NULL,6)=6，不能丟掉6。原左8的s=1，右6的s=2，違反左偏性質，交換整棵左右子樹。結果 5(6(9(14,16),12),8)。新根5，右子樹1個節點，12在level3，根到NULL最短2邊。若左s小於右s，交換左右子樹。
 
 英文：the node that will become the new root 將成為新根的節點；smaller than 小於，smallest 最小的；what operation is required 問所需操作而非數量；to maintain the leftist property 為了維持左偏性質；number of edges 邊數。
+
+## 基礎重測：s-value 與左偏性質
+
+自編樹 2(5(8(15,-),-),7(10,12))，s(NULL)=0。s(5)=1，s(7)=2，根左s<右s，違反左偏性質。交換整棵左右子樹，得到 2(7(10,12),5(8(15,-),-))，根s=2，符合最小堆積及左偏性質。
+
+英文：Does the root satisfy the leftist property? 根是否符合左偏性質？satisfy=符合、滿足。What operation is required to restore the leftist property at the root? 問恢復根節點左偏性質所需的操作。restore=恢復，maintain=維持，violate=違反；at the root 限定根節點。
