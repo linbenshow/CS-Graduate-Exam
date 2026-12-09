@@ -192,3 +192,55 @@
 |possibly|可能地|Q04 英文補充|
 |respectively|分別地|Q04 英文補充|
 |maximize|最大化|Q05|
+|optimal|最佳的|Q05 英文補充|
+|optimize|最佳化|Q05 英文補充|
+|optimization|最佳化（名詞）|Q05 英文補充|
+|corresponding|對應的|Q05 英文補充|
+|performance|效能|Q05 英文補充|
+|integer|整數|Q05 英文補充|
+|variable|變數|Q05 英文補充|
+|require|需要、要求|Q05 英文補充|
+|required|所需的|Q05 英文補充|
+|achieve|達成|Q05 英文補充|
+|store|儲存|Q05 英文補充|
+|amount|數量、容量|Q05 英文補充|
+|cache size|快取大小|Q05 英文補充|
+|miss rate|未命中率|Q05 英文補充|
+|improve|改善|Q05 英文補充|
+|relative clause|關係子句|Q05 英文補充|
+|per|每|Q05 英文補充|
+|per second|每秒|Q05 英文補充|
+|per cycle|每週期|Q05 英文補充|
+|per instruction|每條指令|Q05 英文補充|
+|per process|每個行程|Q05 英文補充|
+|instructions per second|每秒指令數（IPS）|Q05 英文補充|
+|cycles per instruction|每條指令的時脈週期數（CPI）|Q05 英文補充|
+|instructions per cycle|每週期指令數（IPC）|Q05 英文補充|
+|bits per second|每秒位元數（bps）|Q05 英文補充|
+|condition|條件|Q05 英文補充|
+|purpose|目的|Q05 英文補充|
+|target|所求、目標|Q05 英文補充|
+|command|指令|Q05 英文補充|
+|form|形成|Q05 英文補充|
+|height|高度|Q06|
+|based|以…為基礎|Q06|
+|height-based|以高度為基礎的|Q06|
+|leftist tree|左偏樹|Q06|
+|leftist property|左偏性質|Q06|
+|minimum element|最小元素|Q06|
+|delete min|刪除最小值|Q06|
+|merge|合併|Q06|
+|meld|合併|Q06|
+|contain|包含|Q06|
+|external node|外部節點（此處為NULL）|Q06|
+|internal node|內部節點|Q06|
+|shortest path|最短路徑|Q06|
+|null path length|空路徑長度|Q06|
+|rank|秩；結構度量|Q06|
+|priority queue|優先佇列|Q06|
+|maintain|維持|Q06|
+|satisfy|滿足|Q06|
+|property|性質|Q06|
+|equal|相等的|Q06|
+|present participle|現在分詞|Q06|
+|recursive merge|遞迴合併|Q06|
