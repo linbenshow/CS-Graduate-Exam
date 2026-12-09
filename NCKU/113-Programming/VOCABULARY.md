@@ -151,3 +151,44 @@
 |greedy algorithm|貪婪演算法|Q04|
 |maximum cost spanning tree|最大成本生成樹|Q04|
 |minimum cost spanning tree|最小成本生成樹|Q04|
+|bloom filter|布隆過濾器|Q05|
+|assume|假設|Q05|
+|hash|雜湊|Q05|
+|hash function|雜湊函式|Q05|
+|bit array|位元陣列|Q05|
+|indices|索引（複數）|Q05|
+|represent|代表|Q05|
+|query|查詢|Q05|
+|change|改變|Q05|
+|considering|考量到|Q05|
+|minimize|最小化|Q05|
+|probability|機率|Q05|
+|false positive|偽陽性|Q05|
+|false negative|偽陰性|Q05|
+|ideal|理想的|Q05|
+|optimum|最佳的|Q05|
+|modulo|取餘數|Q05|
+|natural logarithm|自然對數|Q05|
+|hash collision|雜湊碰撞|Q05|
+|counting bloom filter|計數型布隆過濾器|Q05|
+|unchanged|保持不變的|Q05|
+|immediately|立即|Q04 英文補充|
+|skip|跳過|Q04 英文補充|
+|select|選取|Q04 英文補充|
+|passive voice|被動語態|Q04 英文補充|
+|active voice|主動語態|Q04 英文補充|
+|past participle|過去分詞|Q04 英文補充|
+|total cost|總成本|Q04 英文補充|
+|current|目前的|Q04 英文補充|
+|spanning forest|生成森林|Q04 英文補充|
+|forest|森林|Q04 英文補充|
+|exactly|恰好|Q04 英文補充|
+|at least|至少|Q04 英文補充|
+|at most|至多|Q04 英文補充|
+|only|僅限|Q04 英文補充|
+|except|除了|Q04 英文補充|
+|always|總是|Q04 英文補充|
+|necessarily|必然地|Q04 英文補充|
+|possibly|可能地|Q04 英文補充|
+|respectively|分別地|Q04 英文補充|
+|maximize|最大化|Q05|
