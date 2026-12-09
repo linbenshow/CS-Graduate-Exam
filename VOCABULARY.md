@@ -387,3 +387,11 @@
 |equal|相等的|成大113 Q06|
 |present participle|現在分詞|成大113 Q06|
 |recursive merge|遞迴合併|成大113 Q06|
+|become|成為|成大113 Q06 英文補充|
+|smaller|較小的|成大113 Q06 英文補充|
+|smallest|最小的|成大113 Q06 英文補充|
+|smaller than|小於|成大113 Q06 英文補充|
+|equal to|等於|成大113 Q06 英文補充|
+|operation|操作|成大113 Q06 英文補充|
+|comparative|比較級|成大113 Q06 英文補充|
+|superlative|最高級|成大113 Q06 英文補充|
