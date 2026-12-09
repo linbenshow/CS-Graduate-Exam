@@ -20,3 +20,12 @@ n=5,m=15。標準獨立均勻雜湊近似 p=(1-exp(-hn/m))^h，h_opt=(m/n)ln2=3l
 
 ## 英文
 Assume that + 子句：假設；where：公式中的「其中」；indices：index 複數；when inserting：當插入時；are not changed：未被改變；to minimize：為了最小化；optimum number：最佳數量；query for：查詢；false positive probability：偽陽性機率。
+
+## 自編變化題與英文所求辨識
+
+m=10，bits=[0,1,1,0,1,0,1,1,0,1]；f1(k)=k mod 10，f2(k)=(2k+1) mod 10，f3(k)=k² mod 10。各題獨立。
+- 插入4：索引4、9、6均為1，無變化。
+- 查詢3：索引3、7、9，位元0、1、1，False。
+- 查詢6：索引6、3、6，位元1、0、1，False。
+- 全部對應位元為1不代表鍵值必然存在。
+- n=2，理想最佳雜湊數量為5 ln 2。注意所求為 number of hash functions，而 to minimize the false positive probability 是目的片語，並非所求機率。query for 表查詢，不是插入。
