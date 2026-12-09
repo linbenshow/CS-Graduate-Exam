@@ -244,3 +244,12 @@
 |equal|相等的|Q06|
 |present participle|現在分詞|Q06|
 |recursive merge|遞迴合併|Q06|
+|become|成為|Q06 英文補充|
+|smaller|較小的|Q06 英文補充|
+|smallest|最小的|Q06 英文補充|
+|smaller than|小於|Q06 英文補充|
+|greater than|大於|Q06 英文補充|
+|equal to|等於|Q06 英文補充|
+|operation|操作|Q06 英文補充|
+|comparative|比較級|Q06 英文補充|
+|superlative|最高級|Q06 英文補充|
