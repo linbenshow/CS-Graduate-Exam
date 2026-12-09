@@ -12,3 +12,5 @@
 - [Q04 Weighted Undirected Graph](Q04-Weighted-Undirected-Graph.md)
 
 - [Q05 Bloom Filter](Q05-Bloom-Filter.md)
+
+- [Q06 Height-based Leftist Tree](Q06-Leftist-Tree.md)
