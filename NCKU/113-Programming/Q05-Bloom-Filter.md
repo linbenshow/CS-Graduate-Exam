@@ -29,3 +29,13 @@ m=10，bits=[0,1,1,0,1,0,1,1,0,1]；f1(k)=k mod 10，f2(k)=(2k+1) mod 10，f3(k)
 - 查詢6：索引6、3、6，位元1、0、1，False。
 - 全部對應位元為1不代表鍵值必然存在。
 - n=2，理想最佳雜湊數量為5 ln 2。注意所求為 number of hash functions，而 to minimize the false positive probability 是目的片語，並非所求機率。query for 表查詢，不是插入。
+
+## 英文補充：所求、目的、關係子句與單位
+
+- Determine the minimum amount of memory required to store 100 integers. 求出儲存100個整數所需最小記憶體容量。integer是整數，variable是變數。required可視為被動關係子句簡化。
+- What is the optimum cache size to minimize the miss rate? 所求是最佳快取大小，目的為降低未命中率。
+- What is the maximum number of nodes in a binary tree of height h? 高度h為已知條件，所求為最大節點數，非達成高度所需節點數。
+- Determine the number of processors required to maximize performance. 所求處理器數量，performance效能，determine求出。
+- What is the maximum number of instructions that a processor can execute per second? that子句修飾instructions；per second每秒不能省略。CPI每指令週期數，IPC每週期指令數，IPS每秒指令數。
+- Determine the cache size required to improve system performance. 求出改善系統效能所需的快取大小。
+- minimum最小值/最小的；minimize使最小化；optimal最佳的；optimize最佳化；optimization最佳化（名詞）。
