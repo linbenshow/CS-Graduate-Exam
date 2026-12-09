@@ -300,3 +300,39 @@
 |greedy algorithm|貪婪演算法|成大113 Q04|
 |maximum cost spanning tree|最大成本生成樹|成大113 Q04|
 |minimum cost spanning tree|最小成本生成樹|成大113 Q04|
+|bloom filter|布隆過濾器|成大113 Q05|
+|hash|雜湊|成大113 Q05|
+|hash function|雜湊函式|成大113 Q05|
+|bit array|位元陣列|成大113 Q05|
+|indices|索引（複數）|成大113 Q05|
+|represent|代表|成大113 Q05|
+|query|查詢|成大113 Q05|
+|change|改變|成大113 Q05|
+|considering|考量到|成大113 Q05|
+|minimize|最小化|成大113 Q05|
+|probability|機率|成大113 Q05|
+|false positive|偽陽性|成大113 Q05|
+|false negative|偽陰性|成大113 Q05|
+|ideal|理想的|成大113 Q05|
+|optimum|最佳的|成大113 Q05|
+|modulo|取餘數|成大113 Q05|
+|natural logarithm|自然對數|成大113 Q05|
+|hash collision|雜湊碰撞|成大113 Q05|
+|counting bloom filter|計數型布隆過濾器|成大113 Q05|
+|unchanged|保持不變的|成大113 Q05|
+|immediately|立即|成大113 Q04 英文補充|
+|skip|跳過|成大113 Q04 英文補充|
+|select|選取|成大113 Q04 英文補充|
+|passive voice|被動語態|成大113 Q04 英文補充|
+|active voice|主動語態|成大113 Q04 英文補充|
+|past participle|過去分詞|成大113 Q04 英文補充|
+|total cost|總成本|成大113 Q04 英文補充|
+|current|目前的|成大113 Q04 英文補充|
+|spanning forest|生成森林|成大113 Q04 英文補充|
+|forest|森林|成大113 Q04 英文補充|
+|only|僅限|成大113 Q04 英文補充|
+|except|除了|成大113 Q04 英文補充|
+|always|總是|成大113 Q04 英文補充|
+|necessarily|必然地|成大113 Q04 英文補充|
+|possibly|可能地|成大113 Q04 英文補充|
+|maximize|最大化|成大113 Q05|
