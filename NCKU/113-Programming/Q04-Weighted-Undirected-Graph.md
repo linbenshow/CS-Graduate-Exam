@@ -28,3 +28,12 @@ DFS stack/recursion，BFS queue，鄰接串列 O(V+E)，皆不以權重決定一
 5. 生成樹邊數 V−1=5。resultant 表最終產生的；How many edges are there in ...? 問範圍內有多少條邊。
 
 英文補充：can + 主詞 + be + 過去分詞 為帶情態助動詞的被動問句；after/before 表事件先後。to visit 修飾 node，visit 的執行者是搜尋程序，不是被走訪的頂點。
+
+## 弱點練習：Kruskal 當下狀態與時間副詞
+
+自編圖：AB10 AC9 BC8 BD6 CD5。
+- DFS A→B→C→D 合法。immediately after visiting 表緊接在走訪之後，不只是 after 的先後限制。
+- 選取 AB、AC 後，BC 是當下唯一會成環的未選邊；CD 此時不成環。後續選 BD，CD 才會成環，但已選滿 V−1 條邊即可停止，不必再檢查 CD。區分當下狀態和最終未選邊。
+- 最大生成樹 AB、AC、BD，總成本 25。
+- total cost of the resultant maximum spanning tree：最終產生的最大生成樹的總成本。
+- Which edge must be skipped after selecting ...?：選取……之後，哪條邊必須被跳過？must be skipped 為情態助動詞加被動語態。
