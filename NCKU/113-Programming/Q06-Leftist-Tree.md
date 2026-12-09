@@ -15,3 +15,9 @@ A 右子樹7節點：錯，只有10、15、12。B 值15位於level 3：根為lev
 
 ## 英文
 After deleting... 操作完成後；the node containing 15 = the node that contains 15，現在分詞修飾名詞；the number of nodes in the right subtree of the root 根的右子樹節點數；shortest path from A to B 從A到B最短路徑；external node 外部空節點，非leaf node。level與depth須確認起算慣例。
+
+## 自編變化題：空右子樹與回溯交換
+
+初始樹 3(6(9(14,16),12),5(8,-))，根層級1，s(NULL)=0，相等不交換。Delete Min 後 merge(5,6)：5 的右子樹為 NULL，因此 merge(NULL,6)=6，不能丟掉6。原左8的s=1，右6的s=2，違反左偏性質，交換整棵左右子樹。結果 5(6(9(14,16),12),8)。新根5，右子樹1個節點，12在level3，根到NULL最短2邊。若左s小於右s，交換左右子樹。
+
+英文：the node that will become the new root 將成為新根的節點；smaller than 小於，smallest 最小的；what operation is required 問所需操作而非數量；to maintain the leftist property 為了維持左偏性質；number of edges 邊數。
