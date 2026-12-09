@@ -37,3 +37,7 @@ DFS stack/recursion，BFS queue，鄰接串列 O(V+E)，皆不以權重決定一
 - 最大生成樹 AB、AC、BD，總成本 25。
 - total cost of the resultant maximum spanning tree：最終產生的最大生成樹的總成本。
 - Which edge must be skipped after selecting ...?：選取……之後，哪條邊必須被跳過？must be skipped 為情態助動詞加被動語態。
+
+## 英文補充：If 條件句與生成森林
+
+If edge (C,D) is added to the current spanning forest, will a cycle be formed? 如果將CD加入目前生成森林，是否形成環？is added在if內表示假設，不是已完成。當已選AB、AC且D孤立，加入CD不成環。生成森林可有多個連通分量，V-k條邊；生成樹連通且V-1條邊。
