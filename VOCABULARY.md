@@ -408,3 +408,20 @@
 |recursively|以遞迴方式|成大113 Q06 英文補充|
 |next|接下來、下一個|成大113 Q06 英文補充|
 |new root|新根節點|成大113 Q06 英文補充|
+|initial|初始的|成大113 Q07|
+|empty|空的|成大113 Q07|
+|Fibonacci heap|費氏堆積|成大113 Q07|
+|sequence|序列、一系列|成大113 Q07|
+|decrease|減少|成大113 Q07|
+|decrease by|減少指定量|成大113 Q07|
+|decrease to|降低至指定值|成大113 Q07|
+|delete-min|刪除最小值|成大113 Q07|
+|proceed|接著進行|成大113 Q07|
+|order|順序|成大113 Q07|
+|cascading cut|連鎖切割|成大113 Q07|
+|min tree|最小堆積樹|成大113 Q07|
+|consolidation|整併|成大113 Q07|
+|mark|標記|成大113 Q07|
+|root list|根串列|成大113 Q07|
+|min pointer|最小值指標|成大113 Q07|
+|cut|切割|成大113 Q07|
