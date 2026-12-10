@@ -17,3 +17,7 @@ A刪12後2棵、D最終2棵均成立；B無實際連鎖切割（函式呼叫語�
 ## Delete Min：提升子節點與整併的時間界線
 
 延續自編練習，根為5(20(30))、8(25)、7、10。刪除5後提升其直接孩子20（保留30），根為20、8、7、10，共4棵，degree為1、1、0、0。整併後剩degree 1、2各一棵，共2棵。根數公式：整併前根數=原根數-1+被刪根的degree。promoting its children=提升該節點的直接子節點；before consolidation, but after removing ... and promoting ...=完成移除及提升之後、整併之前；remain=剩餘。
+
+## Promote 與 Consolidation：相同 Degree 的任選整併
+
+自編初始根為3(8(18),10,15)、6(12)、9。刪除3，提升8、10、15，整併前共5棵，degree multiset={0,0,0,1,1}。兩個0合成1，得到{0,1,1,1}；兩個1合成2，得到{0,1,2}，共3棵。任選相同degree的兩棵根整併，較小key為父；同一次整併中，最終degree分布及根數與整併順序無關（若題目指定走訪順序則依指定）。Which nodes 問哪些節點，How many nodes 問數量；promoting its children 指提升其直接子節點為根。
