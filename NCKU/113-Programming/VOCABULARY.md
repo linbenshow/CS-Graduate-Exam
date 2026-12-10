@@ -292,3 +292,18 @@
 |remove|移除|Q07|
 |its|它的（所有格）|Q07|
 |children|子節點（複數）|Q07|
+|red-black tree|紅黑樹|Q08|
+|where|其中（補充說明）|Q08|
+|indicate|表示、指出|Q08|
+|dark|深色的|Q08|
+|color|顏色|Q08|
+|white|白色的|Q08|
+|denote|表示|Q08|
+|recoloring|重新著色|Q08|
+|rotation|旋轉|Q08|
+|uncle|叔節點|Q08|
+|grandparent|祖父節點|Q08|
+|black height|黑高|Q08|
+|red-red violation|紅紅違規|Q08|
+|self-balancing binary search tree|自平衡二元搜尋樹|Q08|
+|NIL|空葉節點|Q08|
