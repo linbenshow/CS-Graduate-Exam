@@ -257,3 +257,8 @@
 |violation|違反（名詞）|Q06 英文補充|
 |at the root|在根節點|Q06 英文補充|
 |s-value|至空節點的最短路徑長度（本題定義）|Q06 英文補充|
+|how many times|幾次|Q06 英文補充|
+|how much time|多少時間|Q06 英文補充|
+|during|在……期間|Q06 英文補充|
+|return|回傳|Q06 英文補充|
+|base case|遞迴終止條件|Q06 英文補充|
