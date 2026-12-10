@@ -262,3 +262,7 @@
 |during|在……期間|Q06 英文補充|
 |return|回傳|Q06 英文補充|
 |base case|遞迴終止條件|Q06 英文補充|
+|occur|發生|Q06 英文補充|
+|recursively|以遞迴方式|Q06 英文補充|
+|next|接下來、下一個|Q06 英文補充|
+|new root|新根節點|Q06 英文補充|
