@@ -286,3 +286,9 @@
 |both|兩者皆|Q07|
 |both operations|兩項操作|Q07|
 |is marked|被標記|Q07|
+|promote|提升、晉升|Q07|
+|promoting its children|提升其子節點|Q07|
+|remain|剩餘|Q07|
+|remove|移除|Q07|
+|its|它的（所有格）|Q07|
+|children|子節點（複數）|Q07|
