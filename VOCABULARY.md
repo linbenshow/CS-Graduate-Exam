@@ -425,3 +425,6 @@
 |root list|根串列|成大113 Q07|
 |min pointer|最小值指標|成大113 Q07|
 |cut|切割|成大113 Q07|
+|both|兩者皆|成大113 Q07|
+|both operations|兩項操作|成大113 Q07|
+|is marked|被標記|成大113 Q07|
