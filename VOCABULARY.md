@@ -449,3 +449,15 @@
 |red-red violation|紅紅違規|成大113 Q08|
 |self-balancing binary search tree|自平衡二元搜尋樹|成大113 Q08|
 |NIL|空葉節點|成大113 Q08|
+|capacity|容量|成大113 Q09|
+|data node|資料節點|成大113 Q09|
+|index node|索引節點|成大113 Q09|
+|whose|……的（關係詞）|成大113 Q09|
+|split|分裂|成大113 Q09|
+|overflow|溢位|成大113 Q09|
+|underflow|低於最低容量|成大113 Q09|
+|separator key|分隔鍵值|成大113 Q09|
+|redistribution|重新分配|成大113 Q09|
+|borrow|借用|成大113 Q09|
+|copy up|向上複製|成大113 Q09|
+|push up|向上提升|成大113 Q09|
