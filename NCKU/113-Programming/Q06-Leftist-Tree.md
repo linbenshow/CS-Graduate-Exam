@@ -27,3 +27,9 @@ After deleting... 操作完成後；the node containing 15 = the node that conta
 自編樹 2(5(8(15,-),-),7(10,12))，s(NULL)=0。s(5)=1，s(7)=2，根左s<右s，違反左偏性質。交換整棵左右子樹，得到 2(7(10,12),5(8(15,-),-))，根s=2，符合最小堆積及左偏性質。
 
 英文：Does the root satisfy the leftist property? 根是否符合左偏性質？satisfy=符合、滿足。What operation is required to restore the leftist property at the root? 問恢復根節點左偏性質所需的操作。restore=恢復，maintain=維持，violate=違反；at the root 限定根節點。
+
+## 遞迴 Merge 重測解法
+
+自編樹 A=3(8(15,-),10)，B=5(9,12)。遞迴 merge(3,5)→merge(10,5)→merge(12,10)→merge(NULL,12)。回溯時10左s=0右s=1，交換；5左右s=1，不交換；3左s=1右s=2，交換。結果3(5(9,10(12,-)),8(15,-))。左子樹4節點，根s=2，12在level4，交換共2次（10與3）。相等不交換。
+
+英文：how many times=幾次；how much time=多少時間；during=在…期間；after merging=合併後；resultant tree=最終產生的樹；s-value of the new root 問根本身而非兩子樹。
