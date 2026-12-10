@@ -13,3 +13,7 @@ A刪12後2棵、D最終2棵均成立；B無實際連鎖切割（函式呼叫語�
 ## 自編切割與連鎖切割練習
 
 初始樹5(10(14(25),16),20(30))，所有節點未標記。14減6成8，切下8及25，標記10，根串列5、8。16減9成7，切下7，已標記的10再失去子節點，因此連鎖切下10並清除標記；父5為根，停止。最終根串列5、8、7、10，共4棵樹，最小值5，總節點7。Decrease Key 不執行 consolidation。英文：Does a cascading cut occur? 為是否發生的問句；both operations=兩項操作皆完成；is marked=被標記。
+
+## Delete Min：提升子節點與整併的時間界線
+
+延續自編練習，根為5(20(30))、8(25)、7、10。刪除5後提升其直接孩子20（保留30），根為20、8、7、10，共4棵，degree為1、1、0、0。整併後剩degree 1、2各一棵，共2棵。根數公式：整併前根數=原根數-1+被刪根的degree。promoting its children=提升該節點的直接子節點；before consolidation, but after removing ... and promoting ...=完成移除及提升之後、整併之前；remain=剩餘。
