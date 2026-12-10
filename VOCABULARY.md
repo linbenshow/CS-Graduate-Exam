@@ -428,3 +428,9 @@
 |both|兩者皆|成大113 Q07|
 |both operations|兩項操作|成大113 Q07|
 |is marked|被標記|成大113 Q07|
+|promote|提升、晉升|成大113 Q07|
+|promoting its children|提升其子節點|成大113 Q07|
+|remain|剩餘|成大113 Q07|
+|remove|移除|成大113 Q07|
+|its|它的（所有格）|成大113 Q07|
+|children|子節點（複數）|成大113 Q07|
