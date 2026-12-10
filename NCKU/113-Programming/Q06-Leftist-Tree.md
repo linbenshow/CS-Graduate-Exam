@@ -33,3 +33,9 @@ After deleting... 操作完成後；the node containing 15 = the node that conta
 自編樹 A=3(8(15,-),10)，B=5(9,12)。遞迴 merge(3,5)→merge(10,5)→merge(12,10)→merge(NULL,12)。回溯時10左s=0右s=1，交換；5左右s=1，不交換；3左s=1右s=2，交換。結果3(5(9,10(12,-)),8(15,-))。左子樹4節點，根s=2，12在level4，交換共2次（10與3）。相等不交換。
 
 英文：how many times=幾次；how much time=多少時間；during=在…期間；after merging=合併後；resultant tree=最終產生的樹；s-value of the new root 問根本身而非兩子樹。
+
+## 分階段 Merge：右子樹與另一棵完整樹
+
+自編 A=2(6,8)，B=4(7,11)。遞迴：merge(2,4)→merge(8,4)→merge(11,8)→merge(NULL,11)。回溯時8的左s=0右s=1，交換；4的左7與右8均s=1，不交換；2的左6 s=1、右4 s=2，交換。最終2(4(7,8(11,-)),6)，根s=2，交換共2次（8、2）。遞迴合併的是較小根的右子樹與另一棵完整樹，不是兩棵樹的右子樹。
+
+英文：Which two subtrees will be merged recursively next? 接下來哪兩棵子樹將被遞迴合併？At which node will the first swap occur during the merge operation? 合併期間第一次交換發生在哪個節點？occur=發生，next=接下來，recursively=以遞迴方式，new root=新根節點。
