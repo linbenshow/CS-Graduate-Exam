@@ -434,3 +434,18 @@
 |remove|移除|成大113 Q07|
 |its|它的（所有格）|成大113 Q07|
 |children|子節點（複數）|成大113 Q07|
+|red-black tree|紅黑樹|成大113 Q08|
+|where|其中（補充說明）|成大113 Q08|
+|indicate|表示、指出|成大113 Q08|
+|dark|深色的|成大113 Q08|
+|color|顏色|成大113 Q08|
+|white|白色的|成大113 Q08|
+|denote|表示|成大113 Q08|
+|recoloring|重新著色|成大113 Q08|
+|rotation|旋轉|成大113 Q08|
+|uncle|叔節點|成大113 Q08|
+|grandparent|祖父節點|成大113 Q08|
+|black height|黑高|成大113 Q08|
+|red-red violation|紅紅違規|成大113 Q08|
+|self-balancing binary search tree|自平衡二元搜尋樹|成大113 Q08|
+|NIL|空葉節點|成大113 Q08|
