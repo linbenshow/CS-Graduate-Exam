@@ -266,3 +266,20 @@
 |recursively|以遞迴方式|Q06 英文補充|
 |next|接下來、下一個|Q06 英文補充|
 |new root|新根節點|Q06 英文補充|
+|initial|初始的|Q07|
+|empty|空的|Q07|
+|Fibonacci heap|費氏堆積|Q07|
+|sequence|序列、一系列|Q07|
+|decrease|減少|Q07|
+|decrease by|減少指定量|Q07|
+|decrease to|降低至指定值|Q07|
+|delete-min|刪除最小值|Q07|
+|proceed|接著進行|Q07|
+|order|順序|Q07|
+|cascading cut|連鎖切割|Q07|
+|min tree|最小堆積樹|Q07|
+|consolidation|整併|Q07|
+|mark|標記|Q07|
+|root list|根串列|Q07|
+|min pointer|最小值指標|Q07|
+|cut|切割|Q07|
