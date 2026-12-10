@@ -283,3 +283,6 @@
 |root list|根串列|Q07|
 |min pointer|最小值指標|Q07|
 |cut|切割|Q07|
+|both|兩者皆|Q07|
+|both operations|兩項操作|Q07|
+|is marked|被標記|Q07|
