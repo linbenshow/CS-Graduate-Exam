@@ -343,3 +343,15 @@
 |sufficiently|足夠地|Q11|
 |recurrence|遞迴關係式|Q11|
 |master theorem|主定理|Q11|
+|fully connected|全連接|Q12|
+|neuron|神經元|Q12|
+|connection|連接|Q12|
+|hidden layer|隱藏層|Q12|
+|input layer|輸入層|Q12|
+|output layer|輸出層|Q12|
+|transpose|轉置|Q12|
+|weighted sum|加權總和|Q12|
+|scalar multiplication|純量乘法|Q12|
+|parenthesization|括號化|Q12|
+|matrix chain multiplication|矩陣鏈乘法|Q12|
+|minimum number of multiplications|最少乘法次數|Q12|
