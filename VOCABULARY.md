@@ -497,3 +497,13 @@
 |parenthesization|括號化|成大113 Q12|
 |matrix chain multiplication|矩陣鏈乘法|成大113 Q12|
 |minimum number of multiplications|最少乘法次數|成大113 Q12|
+|subsequence|子序列|成大113 Q13|
+|substring|子字串（連續）|成大113 Q13|
+|longest common subsequence|最長共同子序列|成大113 Q13|
+|length|長度|成大113 Q13|
+|recursive formula|遞迴公式|成大113 Q13|
+|match|匹配|成大113 Q13|
+|discard|捨棄|成大113 Q13|
+|contiguous|連續的|成大113 Q13|
+|relative order|相對順序|成大113 Q13|
+|traceback|回推|成大113 Q13|
