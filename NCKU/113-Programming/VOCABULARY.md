@@ -355,3 +355,13 @@
 |parenthesization|括號化|Q12|
 |matrix chain multiplication|矩陣鏈乘法|Q12|
 |minimum number of multiplications|最少乘法次數|Q12|
+|subsequence|子序列|Q13|
+|substring|子字串（連續）|Q13|
+|longest common subsequence|最長共同子序列|Q13|
+|length|長度|Q13|
+|recursive formula|遞迴公式|Q13|
+|match|匹配|Q13|
+|discard|捨棄|Q13|
+|contiguous|連續的|Q13|
+|relative order|相對順序|Q13|
+|traceback|回推|Q13|
