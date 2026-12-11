@@ -461,3 +461,12 @@
 |borrow|借用|成大113 Q09|
 |copy up|向上複製|成大113 Q09|
 |push up|向上提升|成大113 Q09|
+|binary trie|二元前綴樹|成大113 Q10|
+|trie|前綴樹|成大113 Q10|
+|Patricia|壓縮前綴樹|成大113 Q10|
+|transform|轉換|成大113 Q10|
+|transformation|轉換（名詞）|成大113 Q10|
+|bit index|位元位置|成大113 Q10|
+|compress|壓縮|成大113 Q10|
+|branch|分支|成大113 Q10|
+|back pointer|回指指標|成大113 Q10|
