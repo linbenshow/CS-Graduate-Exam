@@ -470,3 +470,18 @@
 |compress|壓縮|成大113 Q10|
 |branch|分支|成大113 Q10|
 |back pointer|回指指標|成大113 Q10|
+|matrix|矩陣|成大113 Q11|
+|matrices|矩陣（複數）|成大113 Q11|
+|partition|分割|成大113 Q11|
+|submatrix|子矩陣|成大113 Q11|
+|assuming|假設|成大113 Q11|
+|dimension|維度|成大113 Q11|
+|subdivision|細分|成大113 Q11|
+|yield|產生|成大113 Q11|
+|decompose|分解|成大113 Q11|
+|undergo|經歷|成大113 Q11|
+|invoke|呼叫|成大113 Q11|
+|asymptotic tight bound|漸近緊確界|成大113 Q11|
+|sufficiently|足夠地|成大113 Q11|
+|recurrence|遞迴關係式|成大113 Q11|
+|master theorem|主定理|成大113 Q11|
