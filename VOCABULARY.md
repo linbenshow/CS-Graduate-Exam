@@ -485,3 +485,15 @@
 |sufficiently|足夠地|成大113 Q11|
 |recurrence|遞迴關係式|成大113 Q11|
 |master theorem|主定理|成大113 Q11|
+|fully connected|全連接|成大113 Q12|
+|neuron|神經元|成大113 Q12|
+|connection|連接|成大113 Q12|
+|hidden layer|隱藏層|成大113 Q12|
+|input layer|輸入層|成大113 Q12|
+|output layer|輸出層|成大113 Q12|
+|transpose|轉置|成大113 Q12|
+|weighted sum|加權總和|成大113 Q12|
+|scalar multiplication|純量乘法|成大113 Q12|
+|parenthesization|括號化|成大113 Q12|
+|matrix chain multiplication|矩陣鏈乘法|成大113 Q12|
+|minimum number of multiplications|最少乘法次數|成大113 Q12|
