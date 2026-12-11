@@ -328,3 +328,18 @@
 |compress|壓縮|Q10|
 |branch|分支|Q10|
 |back pointer|回指指標|Q10|
+|matrix|矩陣|Q11|
+|matrices|矩陣（複數）|Q11|
+|partition|分割|Q11|
+|submatrix|子矩陣|Q11|
+|assuming|假設|Q11|
+|dimension|維度|Q11|
+|subdivision|細分|Q11|
+|yield|產生|Q11|
+|decompose|分解|Q11|
+|undergo|經歷|Q11|
+|invoke|呼叫|Q11|
+|asymptotic tight bound|漸近緊確界|Q11|
+|sufficiently|足夠地|Q11|
+|recurrence|遞迴關係式|Q11|
+|master theorem|主定理|Q11|
