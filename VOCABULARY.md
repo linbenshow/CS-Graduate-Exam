@@ -507,3 +507,12 @@
 |contiguous|連續的|成大113 Q13|
 |relative order|相對順序|成大113 Q13|
 |traceback|回推|成大113 Q13|
+|lower bound|下界|成大113 Q14|
+|employ|使用、採用|成大113 Q14|
+|exchange|交換|成大113 Q14|
+|comparison sort|比較式排序|成大113 Q14|
+|decision tree|決策樹|成大113 Q14|
+|permutation|排列|成大113 Q14|
+|factorial|階乘|成大113 Q14|
+|distinct|相異的|成大113 Q14|
+|worst case|最壞情況|成大113 Q14|
