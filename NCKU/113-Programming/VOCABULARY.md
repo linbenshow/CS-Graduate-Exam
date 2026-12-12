@@ -365,3 +365,12 @@
 |contiguous|連續的|Q13|
 |relative order|相對順序|Q13|
 |traceback|回推|Q13|
+|lower bound|下界|Q14|
+|employ|使用、採用|Q14|
+|exchange|交換|Q14|
+|comparison sort|比較式排序|Q14|
+|decision tree|決策樹|Q14|
+|permutation|排列|Q14|
+|factorial|階乘|Q14|
+|distinct|相異的|Q14|
+|worst case|最壞情況|Q14|
