@@ -516,3 +516,14 @@
 |factorial|階乘|成大113 Q14|
 |distinct|相異的|成大113 Q14|
 |worst case|最壞情況|成大113 Q14|
+|feasible solution|可行解|成大113 Q15|
+|feasible|可行的|成大113 Q15|
+|difference constraints|差分限制|成大113 Q15|
+|inequality|不等式|成大113 Q15|
+|relaxation|鬆弛操作|成大113 Q15|
+|negative-weight cycle|負權重環|成大113 Q15|
+|contradiction|矛盾|成大113 Q15|
+|super source|超級源點|成大113 Q15|
+|exist|存在|成大113 Q15|
+|system|系統、聯立式|成大113 Q15|
+|constraint|限制條件|成大113 Q15|
