@@ -374,3 +374,14 @@
 |factorial|階乘|Q14|
 |distinct|相異的|Q14|
 |worst case|最壞情況|Q14|
+|feasible solution|可行解|Q15|
+|feasible|可行的|Q15|
+|difference constraints|差分限制|Q15|
+|inequality|不等式|Q15|
+|relaxation|鬆弛操作|Q15|
+|negative-weight cycle|負權重環|Q15|
+|contradiction|矛盾|Q15|
+|super source|超級源點|Q15|
+|exist|存在|Q15|
+|system|系統、聯立式|Q15|
+|constraint|限制條件|Q15|
