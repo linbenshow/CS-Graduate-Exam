@@ -527,3 +527,32 @@
 |exist|存在|成大113 Q15|
 |system|系統、聯立式|成大113 Q15|
 |constraint|限制條件|成大113 Q15|
+|recurrence relation|遞迴關係式|成大113數學 Q1|
+|characteristic equation|特徵方程式|成大113數學 Q1|
+|homogeneous|齊次|成大113數學 Q1|
+|particular solution|特解|成大113數學 Q1|
+|repeated root|重根|成大113數學 Q1|
+|coefficient|係數|成大113數學 Q2|
+|generating function|生成函數|成大113數學 Q2|
+|generalized binomial theorem|廣義二項式定理|成大113數學 Q2|
+|fraction|分數|成大113數學 Q2|
+|shift|位移|成大113數學 Q3|
+|derivative|導函數|成大113數學 Q3|
+|differentiation|微分|成大113數學 Q3|
+|finite state machine|有限狀態機|成大113數學 Q4|
+|input alphabet|輸入集合|成大113數學 Q4|
+|output alphabet|輸出集合|成大113數學 Q4|
+|transition function|狀態轉移函數|成大113數學 Q4|
+|output function|輸出函數|成大113數學 Q4|
+|consecutive|連續|成大113數學 Q4|
+|otherwise|否則|成大113數學 Q4|
+|absorbing state|吸收狀態|成大113數學 Q4|
+|self-loop|自我迴圈|成大113數學 Q4|
+|Mealy machine|米利狀態機|成大113數學 Q4|
+|Moore machine|摩爾狀態機|成大113數學 Q4|
+|handshaking lemma|握手定理|成大113數學 Q5|
+|Prüfer sequence|普呂弗序列|成大113數學 Q5|
+|Cayley's formula|凱萊公式|成大113數學 Q5|
+|multiset permutation|重複元素排列|成大113數學 Q5|
+|valid|合法的、有效的|成大113數學 Q5|
+|whether|是否|成大113數學 Q5|
