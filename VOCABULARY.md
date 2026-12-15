@@ -262,7 +262,7 @@
 |illustrate|圖解、舉例說明|成大113 Q03 英文補充|
 |justify|說明理由、論證|成大113 Q03 英文補充|
 |implement|實作|成大113 Q03 英文補充|
-|component|元件|成大113 Q03 英文補充|
+|component|元件；分量|成大113 Q03 英文補充|
 |execute|執行|成大113 Q03 英文補充|
 |recipient|接受者|成大113 Q03 英文補充|
 |instruction|指令|成大113 Q03 英文補充|
@@ -556,3 +556,13 @@
 |multiset permutation|重複元素排列|成大113數學 Q5|
 |valid|合法的、有效的|成大113數學 Q5|
 |whether|是否|成大113數學 Q5|
+|span|張成（空間）|成大113數學 Q6|
+|subspace|子空間|成大113數學 Q6|
+|linear combination|線性組合|成大113數學 Q6|
+|linearly independent|線性獨立|成大113數學 Q6|
+|basis|基底|成大113數學 Q6|
+|hyperplane|超平面|成大113數學 Q6|
+|Gaussian elimination|高斯消去法|成大113數學 Q6|
+|echelon form|階梯形|成大113數學 Q6|
+|pivot|主元|成大113數學 Q6|
+|scalar multiple|純量倍數|成大113數學 Q6|
