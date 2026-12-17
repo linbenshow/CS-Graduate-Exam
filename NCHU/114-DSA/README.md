@@ -33,3 +33,20 @@
 - 一維轉移 dp[w]=max(dp[w],dp[w−wi]+vi)。0/1 背包容量由大到小，完全背包由小到大（外層迴圈為物品、重量為正整數）。
 
 單字：achievable 可達成的、resources 資源、constraints 限制條件、greedy approach 貪婪法、dynamic programming 動態規劃、optimal substructure 最佳子結構、overlapping subproblems 重疊子問題、state transition 狀態轉移、capacity 容量、pseudo-polynomial 偽多項式、unbounded knapsack 完全背包、fractional knapsack 分數背包。
+
+## Q4 圖論：最短路徑與最小生成樹
+答案 A：Bellman-Ford，適用單源最短路徑且允許負邊。若起點可達負環，受其影響的頂點無有限最短距離。
+
+|演算法|核心操作|時間（常見實作）|
+|---|---|---|
+|Dijkstra|選未確定頂點中累積距離最小者，鬆弛鄰邊；要求非負邊|O((V+E) log V)，binary heap|
+|Bellman-Ford|反覆掃描全部邊並鬆弛，最多 V−1 輪；額外一輪檢查可達負環|O(VE)|
+|Prim|從任意頂點開始，選樹內外最小跨界邊|O(E log V)，連通圖與 binary heap|
+|Kruskal|全圖邊排序，依序選不形成環的邊，常搭配 Union-Find|O(E log E)|
+
+MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d[u]+w(u,v))，只從可達頂點更新。
+- Dijkstra 練習：無向邊 AB=7, AC=3, BC=2, BD=4, CD=9，從 A 出發，順序 A,C,B,D，最終距離 (0,5,3,9)。
+- 同圖 Prim 從 A 選 AC,CB,BD；Kruskal 選 BC,AC,BD；MST 權重9。Prim 不能先選兩端都在樹外的 BC。
+- Bellman-Ford 練習：固定順序 A→C(2), B→A(−5), B→C(6), S→A(4), S→B(7)，立即使用新值。以 (S,A,B,C) 排列，三輪為 (0,4,7,∞)、(0,2,7,6)、(0,2,7,4)，第4輪無更新，無可達負環。圖本身無有向環。
+
+單字：weighted directed graph 加權有向圖、negative edge weight 負邊權重、single source 單一起點、vertices 頂點、shortest path 最短路徑、relaxation 鬆弛、negative weight cycle 負權重環、minimum spanning tree 最小生成樹、crossing edge 跨界邊、cumulative distance 累積距離、acyclic 無環、union-find 互斥集合、priority queue 優先佇列。
