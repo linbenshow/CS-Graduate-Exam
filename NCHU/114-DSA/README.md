@@ -92,3 +92,11 @@ MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d
   - E: 0,3,4,7,10,11,14,14,17,20
 - 時間 O(nW) 為偽多項式，二維空間 O(nW)，一維 O(W)。一維0/1背包容量倒序更新以免重複使用物品；完全背包正序更新（物品外層）。
 - 單字：knapsack 背包、capacity 容量、weight 重量、value 價值、corresponding 對應的、exceed 超過、does not exceed 不超過（≤）、such that 使得、maximum total value 最大總價值、remaining capacity 剩餘容量、pseudo-polynomial 偽多項式。
+
+## Q9 DFS Cycle Detection 環路偵測
+- 有向圖：White=未拜訪，Gray=探索中（仍在遞迴堆疊），Black=探索完成。遇到 White 遞迴深入；遇到 Gray 發現回邊及環路；遇到 Black 不需再次深入。完整 DFS 需從每個未拜訪頂點啟動。
+- 已拜訪不等於仍在堆疊。例 A→B→D、A→C→D 無環路；若先探索 B 分支，C→D 指向已完成的 D。A→B→C→A 則有回邊 C→A。
+- 有向圖存在環路若且唯若完整 DFS 有 back edge（指向祖先或自己）。Tree edge 指向未拜訪頂點，forward edge 為非樹邊且指向後代，cross edge 連接無祖先後代關係的頂點。
+- 簡單無向圖：遇到已拜訪且不是目前頂點父節點的鄰居可判定環路；不能將返回父節點的同一條無向邊當作環路。
+- 鄰接串列實作時間 O(V+E)，額外空間 O(V)（不含圖本身）。負權邊不是一般環路判斷條件；SCC 數量本身也不足以判定。
+- 單字：depth-first search 深度優先搜尋、cycle 環路、detect 偵測、vertex/vertices 頂點、traversal 走訪、ancestor 祖先、recursion stack 遞迴堆疊、back edge 回邊、visited 已拜訪、finished 已完成、directed graph 有向圖、undirected graph 無向圖、strongly connected component 強連通分量。
