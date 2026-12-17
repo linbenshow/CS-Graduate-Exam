@@ -22,3 +22,14 @@
 答案 B：Merge Sort。最差 O(n log n)，因為約 log₂n 層、每層合併 O(n)。Bubble、Insertion、Selection 的最差時間皆 O(n²)。Best worst-case 是比較各演算法最壞情況，而非比較最佳情況。
 
 單字：comparison-based 比較式、non-comparison-based 非比較式、stable 穩定、in-place 原地、auxiliary space 輔助空間、relative order 相對順序、worst-case 最差情況、best-case 最佳情況、frequency 頻率、lower bound 下界、time complexity 時間複雜度。
+
+## Q3 演算法設計策略
+預期答案 D：Dynamic Programming。原題只描述有限資源與限制下的最大價值，未明定問題結構，故不能普遍保證 DP 最有效率。以 0/1 背包為理解範例；分數背包則可採單位價值貪婪法。
+
+- Greedy 每步取局部最佳；DP 保存子問題最佳結果。0/1 背包反例：容量6，物品（重量,價值）=(4,9),(3,6),(3,6)，比例貪婪得9，最佳值12。
+- 定義 dp[i][w] 為前 i 件物品在容量 w 下最大價值。若 w≥wi，dp[i][w]=max(dp[i−1][w],dp[i−1][w−wi]+vi)，否則沿用上一列。初始列為0（重量為正整數）。
+- 練習：容量5，物品(2,3),(3,4),(4,6)，容量0～5的三列為 [0,0,3,3,3,3]、[0,0,3,4,4,7]、[0,0,3,4,6,7]；最佳取前兩件，價值7。
+- 時間 O(nW)，二維空間 O(nW)，一維空間 O(W)，陣列長度 W+1。此時間對二進位容量輸入為偽多項式時間。
+- 一維轉移 dp[w]=max(dp[w],dp[w−wi]+vi)。0/1 背包容量由大到小，完全背包由小到大（外層迴圈為物品、重量為正整數）。
+
+單字：achievable 可達成的、resources 資源、constraints 限制條件、greedy approach 貪婪法、dynamic programming 動態規劃、optimal substructure 最佳子結構、overlapping subproblems 重疊子問題、state transition 狀態轉移、capacity 容量、pseudo-polynomial 偽多項式、unbounded knapsack 完全背包、fractional knapsack 分數背包。
