@@ -417,7 +417,7 @@
 |decrease to|降低至指定值|成大113 Q07|
 |delete-min|刪除最小值|成大113 Q07|
 |proceed|接著進行|成大113 Q07|
-|order|順序|成大113 Q07|
+|order|順序；階數|成大113 Q07|
 |cascading cut|連鎖切割|成大113 Q07|
 |min tree|最小堆積樹|成大113 Q07|
 |consolidation|整併|成大113 Q07|
@@ -566,3 +566,36 @@
 |echelon form|階梯形|成大113數學 Q6|
 |pivot|主元|成大113數學 Q6|
 |scalar multiple|純量倍數|成大113數學 Q6|
+|determinant|行列式|成大113數學 Q7|
+|main diagonal|主對角線|成大113數學 Q7|
+|triangular matrix|三角矩陣|成大113數學 Q7|
+|lower triangular matrix|下三角矩陣|成大113數學 Q7|
+|Sarrus rule|Sarrus 法則|成大113數學 Q7|
+|row operation|列運算|成大113數學 Q7|
+|column operation|行運算|成大113數學 Q7|
+|interchange|交換（兩列或兩行）|成大113數學 Q7|
+|sign|正負號|成大113數學 Q7|
+|product|乘積|成大113數學 Q7|
+|entry|元素（矩陣的）|成大113數學 Q7|
+|square matrix|方陣|成大113數學 Q7|
+|scale|乘上倍數|成大113數學 Q7|
+|evaluate|求值|成大113數學 Q7|
+|eigenvalue|特徵值|成大113數學 Q8|
+|eigenvector|特徵向量|成大113數學 Q8|
+|characteristic polynomial|特徵多項式|成大113數學 Q8|
+|similar matrices|相似矩陣|成大113數學 Q8|
+|invertible|可逆的|成大113數學 Q8|
+|algebraic multiplicity|代數重數|成大113數學 Q8|
+|trace|跡|成大113數學 Q8|
+|diagonalizable|可對角化的|成大113數學 Q8|
+|null space|零空間|成大113數學 Q8|
+|zero vector|零向量|成大113數學 Q8|
+|converse|反向敘述|成大113數學 Q8|
+|vector|向量|成大113數學 Q9|
+|parallel|平行的|成大113數學 Q9|
+|displacement|位移|成大113數學 Q9|
+|initial point|起點|成大113數學 Q9|
+|terminal point|終點|成大113數學 Q9|
+|opposite direction|反方向|成大113數學 Q9|
+|nonzero|非零的|成大113數學 Q9|
+|coordinate|座標|成大113數學 Q9|
