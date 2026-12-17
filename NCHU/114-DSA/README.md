@@ -61,3 +61,14 @@ MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d
 - TSP 決策版（是否存在總權重不超過 K 的巡迴路線）為 NP-Complete；一般最佳化版為 NP-Hard。SAT、3-SAT 為 NP-Complete。複雜度分類採標準決策問題與多項式時間多對一歸約；最佳化問題使用廣義的 NP-Hard 用法。
 
 單字：statement 敘述、polynomial time 多項式時間、deterministic 確定性的、nondeterministic 非確定性的、decision problem 決策問題、certificate 解答證明、verification 驗證、reduction 歸約、decidable 可判定、undecidable 不可判定、halting problem 停機問題、necessary condition 必要條件、sufficient condition 充分條件、at least as hard as 至少與……一樣困難。
+
+## Q6 字串匹配（String Matching）
+- Naive：逐一檢查對齊位置，最壞 O((n−m+1)m)，常簡寫 O(nm)。
+- KMP：LPS[i] 是 P[0..i] 的最長相同真前綴與後綴長度，允許重疊。預處理 O(m)，搜尋 O(n)。ABABCABAB 的 LPS 為 [0,0,1,2,0,1,2,3,4]。
+- KMP 匹配時 i、j 同時加1；不匹配且 j>0 時 j=lps[j−1]，i 不變；j=0 時 i 加1。回退的右移量為舊 j−新 j，對齊起點 i−j。注意 LPS 的索引來自 Pattern 指標 j，不是 Text 指標 i。例：ABABABAC 的 LPS=[0,0,1,2,3,4,5,0]，i=16、j=7 不匹配，查 LPS[6]=5，i 不變，右移2。
+- Boyer-Moore：模式內由右至左比對，Bad Character 與 Good Suffix 規則跳躍，最壞時間依版本而異，基本實作可能 O(nm)。
+- Rabin-Karp：Rolling Hash。未取模公式 Hnew=(Hold−a*b^(m−1))*b+c，其中 a 為移除字元編碼，b 為基底，c 為新字元編碼。實際使用取模並正規化負餘數。固定字長算術下單次更新 O(1)。Hash 不同直接排除；相同仍需逐字確認以避免碰撞。良好雜湊條件下尋找第一個匹配期望 O(n+m)，最壞 O(nm)。
+- 例：a=1 至 f=6、基底10，badcfe 的長度3視窗雜湊依序 214,143,436,365。dcf 首次匹配索引2。碰撞例：123 mod 13=136 mod 13=6，abc 與 acf 不同。
+- n≥m≥1 時搜尋視窗數 n−m+1，若每個視窗比對 m 個字元則總次數 (n−m+1)m；n<m 時沒有完整視窗。例 n=50,m=4，共47個視窗，最壞188次字元比對。
+
+單字：text 原始字串、pattern 搜尋模式、index 索引、first match 第一次匹配、hashing 雜湊、rolling hash 滾動雜湊、hash collision 雜湊碰撞、proper prefix 真前綴、suffix 後綴、substring 子字串、alignment 對齊、mismatch 不匹配、preprocessing 預處理、failure function 失敗函數、overlap 重疊、bad character 壞字元、good suffix 好後綴、search window 搜尋視窗、modulo 取模。
