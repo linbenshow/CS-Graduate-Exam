@@ -50,3 +50,14 @@ MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d
 - Bellman-Ford 練習：固定順序 A→C(2), B→A(−5), B→C(6), S→A(4), S→B(7)，立即使用新值。以 (S,A,B,C) 排列，三輪為 (0,4,7,∞)、(0,2,7,6)、(0,2,7,4)，第4輪無更新，無可達負環。圖本身無有向環。
 
 單字：weighted directed graph 加權有向圖、negative edge weight 負邊權重、single source 單一起點、vertices 頂點、shortest path 最短路徑、relaxation 鬆弛、negative weight cycle 負權重環、minimum spanning tree 最小生成樹、crossing edge 跨界邊、cumulative distance 累積距離、acyclic 無環、union-find 互斥集合、priority queue 優先佇列。
+
+## Q5 計算複雜度：P、NP、NP-Hard、NP-Complete
+
+- P：確定性多項式時間可判定的語言。NP：Yes 實例具有多項式長度且可在多項式時間驗證的證明；NP 是 Nondeterministic Polynomial Time，而非 Non-Polynomial Time。
+- P ⊆ NP；NP-Complete = NP ∩ NP-Hard。NP-Hard 不必屬於 NP，也不必可判定。停機問題不可判定，故不屬於 NP，不是 NP-Complete；在標準多項式時間多對一歸約下為 NP-Hard。
+- A ≤p B 表示能以多項式時間轉換 A 的實例為 B 的實例，保留 Yes/No。B∈P ⇒ A∈P；B∈NP ⇒ A∈NP；A 為 NP-Hard ⇒ B 為 NP-Hard。
+- 證明新決策問題 X 為 NP-Complete：先證明 X∈NP，再從已知 NP-Complete 問題 Y 建立 Y ≤p X；不能反向歸約取代此步。
+- 任一 NP-Complete 問題屬於 P 即推出 P=NP。即使 P=NP，也不代表所有 NP-Hard 問題都可判定，停機問題仍不可判定。P 是否等於 NP 尚未解決。
+- TSP 決策版（是否存在總權重不超過 K 的巡迴路線）為 NP-Complete；一般最佳化版為 NP-Hard。SAT、3-SAT 為 NP-Complete。複雜度分類採標準決策問題與多項式時間多對一歸約；最佳化問題使用廣義的 NP-Hard 用法。
+
+單字：statement 敘述、polynomial time 多項式時間、deterministic 確定性的、nondeterministic 非確定性的、decision problem 決策問題、certificate 解答證明、verification 驗證、reduction 歸約、decidable 可判定、undecidable 不可判定、halting problem 停機問題、necessary condition 必要條件、sufficient condition 充分條件、at least as hard as 至少與……一樣困難。
