@@ -72,3 +72,10 @@ MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d
 - n≥m≥1 時搜尋視窗數 n−m+1，若每個視窗比對 m 個字元則總次數 (n−m+1)m；n<m 時沒有完整視窗。例 n=50,m=4，共47個視窗，最壞188次字元比對。
 
 單字：text 原始字串、pattern 搜尋模式、index 索引、first match 第一次匹配、hashing 雜湊、rolling hash 滾動雜湊、hash collision 雜湊碰撞、proper prefix 真前綴、suffix 後綴、substring 子字串、alignment 對齊、mismatch 不匹配、preprocessing 預處理、failure function 失敗函數、overlap 重疊、bad character 壞字元、good suffix 好後綴、search window 搜尋視窗、modulo 取模。
+
+## Q7 Merge Sort 合併排序
+- 標準陣列版 Merge Sort 採 Divide and Conquer，遞迴分割至單元素，再合併已排序子陣列；T(n)=2T(n/2)+Θ(n)，最佳、平均、最壞 Θ(n log n)，額外空間 O(n)，穩定（相等時優先取左側），非原地排序。
+- Merge 操作比較左右目前首元素，取較小者，僅移動該側指標；一側用完後直接加入另一側剩餘元素，不計元素間比較。
+- 教學例：[38,27,43,3,9,82,10] 分成兩側並排序為 [27,38,43] 和 [3,9,10,82] 後，仍須最後一次合併，得到 [3,9,10,27,38,43,82]。
+- 兩個非空已排序陣列長度 m,n：元素總數 m+n，最少比較 min(m,n)，最多 m+n−1；標準合併時間 Θ(m+n)。例：左 [2,7,9]、右 [1,5,6]，比較4次，右先用完，結果 [1,2,5,6,7,9]。長度5與8的陣列最少5次、最多12次比較。
+- 單字：ascending order 遞增排序、descending order 遞減排序、merge 合併、divide and conquer 分治法、comparison 比較、minimum 最小值、maximum 最大值、auxiliary space 額外空間、stable 穩定、in-place 原地。
