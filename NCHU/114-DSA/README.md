@@ -1,0 +1,24 @@
+# 中興大學 114 資料結構與演算法（甲組）
+
+[原始試卷](https://drive.google.com/file/d/1v6m2k0BFkqC3IupBAzaRjjK3Yq5hrhh4/view)。以下為自行推導的教學筆記，非官方解答。Q1–Q2 位於試卷第1頁（PDF第2頁）。
+
+## Q1 比較式與非比較式排序
+答案 C：Counting Sort。Heap、Quick、Merge 均為比較式排序；Counting 以整數鍵值頻率排序。比較模型最壞情況下界 Ω(n log n)。
+
+|排序|最佳|平均|最壞|穩定|原地|
+|---|---|---|---|---|---|
+|Bubble（提前終止）|n|n²|n²|是|是|
+|Insertion|n|n²|n²|是|是|
+|Selection|n²|n²|n²|否|是|
+|Heap|n log n|n log n|n log n|否|是|
+|Quick|n log n|n log n|n²|否|是（不計堆疊）|
+|Merge（陣列）|n log n|n log n|n log n|是|否|
+|Counting（標準穩定版）|n+k|n+k|n+k|是|否|
+|LSD Radix（穩定子排序）|d(n+k)|d(n+k)|d(n+k)|是|否|
+
+時間欄為常見 Big-O 上界，k 為鍵值範圍或基數，d 為位數。穩定性指相同鍵值的相對順序不變。Bubble 僅嚴格大於才交換；Selection 與 Heap 跨位置交換可反轉相同鍵值，例如 [3A,3B,1] → [1,3B,3A]。Heap 可直接在原始陣列以迭代 Heapify 使用 O(1) 額外空間；零起始索引左右子節點 2i+1、2i+2，父節點 floor((i−1)/2)（非根）。
+
+## Q2 最差時間複雜度
+答案 B：Merge Sort。最差 O(n log n)，因為約 log₂n 層、每層合併 O(n)。Bubble、Insertion、Selection 的最差時間皆 O(n²)。Best worst-case 是比較各演算法最壞情況，而非比較最佳情況。
+
+單字：comparison-based 比較式、non-comparison-based 非比較式、stable 穩定、in-place 原地、auxiliary space 輔助空間、relative order 相對順序、worst-case 最差情況、best-case 最佳情況、frequency 頻率、lower bound 下界、time complexity 時間複雜度。
