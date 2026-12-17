@@ -100,3 +100,12 @@ MST 標準問題為連通無向加權圖，允許負邊。鬆弛 d[v]=min(d[v],d
 - 簡單無向圖：遇到已拜訪且不是目前頂點父節點的鄰居可判定環路；不能將返回父節點的同一條無向邊當作環路。
 - 鄰接串列實作時間 O(V+E)，額外空間 O(V)（不含圖本身）。負權邊不是一般環路判斷條件；SCC 數量本身也不足以判定。
 - 單字：depth-first search 深度優先搜尋、cycle 環路、detect 偵測、vertex/vertices 頂點、traversal 走訪、ancestor 祖先、recursion stack 遞迴堆疊、back edge 回邊、visited 已拜訪、finished 已完成、directed graph 有向圖、undirected graph 無向圖、strongly connected component 強連通分量。
+
+## Q10 Topological Sorting 拓撲排序
+- 有向圖存在拓撲排序若且唯若為 DAG；對每條邊 u→v，u 必須在 v 前面。合法順序可以不唯一。具有至少兩個頂點的強連通有向圖必有環路。
+- Kahn：計算入度，反覆取出入度0頂點並刪除出邊、更新入度。若處理頂點數少於 V，存在環路。對 DAG，任一輪有多於一個入度0候選頂點，排序不唯一；每輪皆只有一個則唯一。
+- DFS：進入頂點記錄 preorder，全部出邊處理完才記錄 finishing order（postorder）；DAG 的拓撲排序為 reverse postorder。一般圖需使用三色法偵測 back edge。拜訪時不必遵守入度限制，返回祖先不等於祖先已完成。
+- 教學例：A→C、A→D、B→D、C→E、D→E，初始入度 A 至 E 為 0,0,1,2,2，Kahn 字母優先得到 ABCDE，不唯一。
+- DFS 教學例：A→B、A→C、B→D、B→E，從 A 開始且鄰居字母優先，拜訪 ABDEC，完成 DEBCA，拓撲排序 ACBED。
+- 鄰接串列配合一般佇列或 DFS，時間 O(V+E)，額外空間 O(V)。Kahn 若用最小堆維持字典序最小候選，時間 O(E+V log V)。
+- 單字：topological sorting 拓撲排序、directed acyclic graph 有向無環圖、in-degree 入度、out-degree 出度、dependency 依賴關係、unique 唯一、valid order 合法順序、visiting order 拜訪順序、finishing order 完成順序、reverse postorder 反向後序、prerequisite 先決條件。
