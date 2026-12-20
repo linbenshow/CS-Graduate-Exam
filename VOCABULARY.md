@@ -661,3 +661,37 @@
 |hexadecimal|十六進位|中興113 Q17|
 |fault tolerance|容錯能力|中興113 Q17|
 |exclusive OR|互斥或|中興113 Q17|
+|non-comparison-based sort|非比較式排序|中興114資結與演算法|
+|worst-case time complexity|最壞時間複雜度|中興114資結與演算法|
+|achievable|可達成的|中興114資結與演算法|
+|limited resources|有限資源|中興114資結與演算法|
+|constraints|限制|中興114資結與演算法|
+|weighted directed graph|加權有向圖|中興114資結與演算法|
+|single source|單一來源|中興114資結與演算法|
+|reduced to|歸約至|中興114資結與演算法|
+|polynomial time|多項式時間|中興114資結與演算法|
+|halting problem|停機問題|中興114資結與演算法|
+|first match|第一次匹配|中興114資結與演算法|
+|corresponding weights|對應重量|中興114資結與演算法|
+|exceed capacity|超過容量|中興114資結與演算法|
+|back edge|回邊|中興114資結與演算法|
+|ancestor|祖先|中興114資結與演算法|
+|recursion stack|遞迴堆疊|中興114資結與演算法|
+|balanced distribution|平衡分布|中興114資結與演算法|
+|undo operation|復原操作|中興114資結與演算法|
+|open addressing|開放定址|中興114資結與演算法|
+|load factor|負載因子|中興114資結與演算法|
+|probe|探查|中興114資結與演算法|
+|circular queue|環狀佇列|中興114資結與演算法|
+|non-overlapping|不重疊的|中興114資結與演算法|
+|in-order successor|中序後繼|中興114資結與演算法|
+|post-order traversal|後序走訪|中興114資結與演算法|
+|heapify-up|向上調整堆積|中興114資結與演算法|
+|underlying storage|底層儲存空間|中興114資結與演算法|
+|allocate / deallocate|配置／釋放|中興114資結與演算法|
+|capacity expansion|容量擴充|中興114資結與演算法|
+|growth factor|成長倍率|中興114資結與演算法|
+|trade-off|權衡|中興114資結與演算法|
+|random access|隨機存取|中興114資結與演算法|
+|arbitrary positions|任意位置|中興114資結與演算法|
+|amortized complexity|攤銷複雜度|中興114資結與演算法|
