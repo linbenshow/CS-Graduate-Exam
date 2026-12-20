@@ -11,3 +11,5 @@
 [成大113 計算機數學](NCKU/113-Math/README.md)
 
 [中興113 計算機組織與作業系統](NCHU/113-CO-OS/README.md)
+
+[中興114 資料結構與演算法](NCHU/114-DS-ALGO/README.md)
