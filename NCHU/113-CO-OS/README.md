@@ -1,6 +1,6 @@
 # 中興113｜計算機組織與作業系統（甲組）
 
-本次同步範圍：Q1–Q17，第一至第三大題；第四大題兩問答尚未納入。
+同步範圍：Q1–Q19，含第四大題兩問答，全卷題意及解析。
 
 - [題意整理（無答案）](QUESTIONS.md)
 - [逐題解析與推導](SOLUTIONS.md)
@@ -30,3 +30,5 @@
 |Q15|Hardware Multithreading|D|
 |Q16|Cache Miss CPI|D：7|
 |Q17|RAID 4|C：F031（以指定舊 P 更新）|
+|Q18|4-bit Adder/Subtractor|4 XOR，c0=sub|
+|Q19|Pipeline Forwarding|$2: MEM/WB→EX；$3: EX/MEM→EX；0 stall，7 cycles|
