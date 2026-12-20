@@ -1,6 +1,6 @@
-# 中興113｜逐題解析 Q1–17
+# 中興113｜逐題解析 Q1–19
 
-來源：國立中興大學113學年度碩士班招生考試，資訊工程學系甲組，計算機組織與作業系統，第1–7頁（原卷文字已重新查核；Q17 表格亦檢視 PDF 頁面）。非官方答案；以下為整理與推導。
+來源：國立中興大學113學年度碩士班招生考試，資訊工程學系甲組，計算機組織與作業系統，第1–8頁（原卷文字與 Q17–Q19 圖表已查核）。非官方答案；以下為整理與推導。
 
 ## Q1 Process / Thread / Two-phase locking
 
@@ -103,6 +103,34 @@ Fine 每週期選擇就緒 thread，可隱藏短長停滯但個別 thread 可能
 **推導答案：C：F031（以指定舊 P 更新）**
 
 P′=P⊕D0⊕D0′；2FFE⊕AB9C=8462，⊕7453=F031。原表舊資料 XOR=138B 並非2FFE；完整重算新 parity=CC44，不在選項。原卷頁面已核對，故保留歧義。典型 read-modify-write 讀舊資料＋舊 parity、寫新資料＋新 parity，共4 I/O；需假設舊 parity 正確才能維護一致性。
+
+## Q18 4-bit Adder/Subtractor
+
+**推導答案：B 的四個位元各接一個 XOR，另一輸入均接 sub；A 直入，c0=sub。**
+
+B XOR 0=B，B XOR 1=NOT B。因此 S=A+(B XOR {4{sub}})+sub（取低四位元）。sub=0 為 A+B；sub=1 為 A+NOT B+1=A−B（mod 16）。最後 carry-out 與 signed overflow 不等價。二補數為逐位反相再加1。
+
+```text
+b3 ─ XOR ─┐
+b2 ─ XOR ─┤
+b1 ─ XOR ─┼→ B input of four-bit adder
+b0 ─ XOR ─┘
+sub feeds each XOR and c0; A input unchanged.
+```
+
+## Q19 Pipeline Forwarding
+
+**推導答案：$2 由 MEM/WB → EX；$3 由 EX/MEM → EX。**
+
+lw 寫 $2，add 寫 $3，sub 讀兩者並寫 $4。兩重 RAW 相依。標準五階段、完整 forwarding、無其他停滯時：
+
+|指令|C1|C2|C3|C4|C5|C6|C7|
+|---|---|---|---|---|---|---|---|
+|lw|IF|ID|EX|MEM|WB|||
+|add||IF|ID|EX|MEM|WB||
+|sub|||IF|ID|EX|MEM|WB|
+
+C4 結束：lw 的載入值在 MEM/WB、add 的 ALU 結果在 EX/MEM。C5 兩條路徑直接送入 sub 的 EX/ALU 兩個輸入。原卷簡化框圖可以畫成 WB 端→EX（$2）、MEM 端→EX（$3），但精確來源是相應的管線暫存器。標明暫存器號碼。0 stall，共 3+5−1=7 cycles。緊鄰 lw 的消費者一般需 1 stall；中間有一條獨立指令即能隱藏此延遲。Forwarding 不取消 WB。
 
 ## 共通解題提醒
 
