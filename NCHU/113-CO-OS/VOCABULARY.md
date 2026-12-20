@@ -73,3 +73,33 @@
 |hexadecimal|十六進位|中興113 Q17|
 |fault tolerance|容錯能力|中興113 Q17|
 |exclusive OR|互斥或|中興113 Q17|
+|adder|加法器|中興113 Q18|
+|subtractor|減法器|中興113 Q18|
+|logic gate|邏輯閘|中興113 Q18|
+|modify|修改|中興113 Q18|
+|listed below|列在下方|中興113 Q18|
+|control signal|控制訊號|中興113 Q18|
+|be used as|被用作|中興113 Q18|
+|carry-in|輸入進位|中興113 Q18|
+|carry-out|輸出進位|中興113 Q18|
+|least significant bit|最低有效位元|中興113 Q18|
+|most significant bit|最高有效位元|中興113 Q18|
+|one's complement|一補數|中興113 Q18|
+|two's complement|二補數|中興113 Q18|
+|instruction sequence|指令序列|中興113 Q19|
+|data hazard|資料危障|中興113 Q19|
+|illustrate|圖解、說明|中興113 Q19|
+|forwarding|資料轉送|中興113 Q19|
+|bypassing|旁路傳送|中興113 Q19|
+|technique|技術|中興113 Q19|
+|eliminate|消除|中興113 Q19|
+|according to|根據|中興113 Q19|
+|be labeled with|標註|中興113 Q19|
+|register number|暫存器編號|中興113 Q19|
+|dependency|相依關係|中興113 Q19|
+|operand|運算元|中興113 Q19|
+|destination|目的地|中興113 Q19|
+|source|來源|中興113 Q19|
+|read after write|寫入後讀取|中興113 Q19|
+|write after read|讀取後寫入|中興113 Q19|
+|write after write|寫入後寫入|中興113 Q19|
