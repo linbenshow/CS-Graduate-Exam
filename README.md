@@ -9,3 +9,5 @@
 [成大113 程式設計](NCKU/113-Programming/README.md)
 
 [成大113 計算機數學](NCKU/113-Math/README.md)
+
+[中興113 計算機組織與作業系統](NCHU/113-CO-OS/README.md)
