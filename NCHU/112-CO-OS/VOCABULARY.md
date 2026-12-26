@@ -19,5 +19,13 @@
 |software interrupt|軟體中斷|Q3|1|0|
 |mapping|對應關係、映射|Q3|1|0|
 |one-to-one mapping|一對一的對應關係|Q3|1|0|
+|efficient|有效率的|Q4|1|0|
+|storage space|儲存空間（此處指記憶體空間）|Q4|1|0|
+|dynamically|動態地|Q4|1|0|
+|released|被釋放（原形 release）|Q4|1|0|
+|declares|宣告（原形 declare）|Q4|1|0|
+|segment|區段、記憶體區段|Q4|1|0|
+|appear|出現|Q4|1|0|
+|procedures|副程式、程序（此處指程式中的副程式）|Q4|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
