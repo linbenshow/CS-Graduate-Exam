@@ -7,7 +7,7 @@
 |differences|差異、不同之處|Q3|1|0|
 |relationship|關係、關聯|Q3|1|0|
 |provides a wrapper for|為……提供一層封裝|Q3|1|0|
-|often|經常、往往|Q3|1|0|
+|often|經常、往往|Q3、Q5|2|1|
 |portability|可移植性|Q3|1|0|
 |the former|前者|Q3|1|0|
 |the latter|後者|Q3|1|0|
@@ -27,5 +27,20 @@
 |segment|區段、記憶體區段|Q4|1|0|
 |appear|出現|Q4|1|0|
 |procedures|副程式、程序（此處指程式中的副程式）|Q4|1|0|
+|often kept|通常存放、經常被保留|Q5|1|0|
+|translation look-aside buffer|位址轉譯快取（TLB）|Q5|1|0|
+|bypass|繞過|Q5|1|0|
+|increase|增加|Q5|1|0|
+|context switch time|上下文切換所需的時間|Q5|1|0|
+|since|因為（本句表原因）|Q5|1|0|
+|restored|還原、恢復|Q5|1|0|
+|mapped|映射的|Q5|1|0|
+|memory-mapped|記憶體映射的|Q5|1|0|
+|invoke|呼叫|Q5|1|0|
+|mmap()|建立記憶體映射的系統呼叫名稱|Q5|1|0|
+|implementation|實作、實現方式|Q5|1|0|
+|trigger a trap|觸發陷阱（同步例外）|Q5|1|0|
+|inverted|反向的、倒置的|Q5|1|0|
+|inverted page tables|反向頁表|Q5|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
