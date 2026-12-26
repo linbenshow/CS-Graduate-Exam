@@ -42,5 +42,14 @@
 |trigger a trap|觸發陷阱（同步例外）|Q5|1|0|
 |inverted|反向的、倒置的|Q5|1|0|
 |inverted page tables|反向頁表|Q5|1|0|
+|several|數個、好幾個|Q8|1|0|
+|concurrently|並行地、在同一段時間內進行|Q8|1|0|
+|depends on|取決於、視……而定|Q8|1|0|
+|particular order|特定順序|Q8|1|0|
+|in which|依照該順序（此處修飾 order）|Q8|1|0|
+|takes place|發生、進行（原卷誤印 takes places）|Q8|1|0|
+|critical|關鍵的、臨界的|Q8|1|0|
+|mutually|互相地、彼此|Q8|1|0|
+|condition|條件、狀態|Q8|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
