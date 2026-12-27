@@ -85,3 +85,10 @@ Q3 的 an explicit request to the kernel made via a software interrupt 中，mad
 |translation look-aside buffer|位址轉譯快取（TLB）|1|0|Q5|—|—|
 |trigger a trap|觸發陷阱（同步例外）|1|0|Q5|—|—|
 |upon|當……發生時|1|0|Q11|—|—|
+|exhibit|呈現、表現出|1|0|Q19|—|—|
+|tendency|傾向|1|0|Q19|—|—|
+|reference|存取／引用|1|0|Q19|—|—|
+|close to|接近、靠近（此題指位址）|1|0|Q19|—|—|
+|recently accessed|最近存取過的|1|0|Q19|—|—|
+|spatial locality|空間區域性|1|0|Q19|—|—|
+|temporal locality|時間區域性|1|0|Q19|—|—|
