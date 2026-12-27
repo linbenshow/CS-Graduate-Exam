@@ -92,3 +92,9 @@ Q3 的 an explicit request to the kernel made via a software interrupt 中，mad
 |recently accessed|最近存取過的|1|0|Q19|—|—|
 |spatial locality|空間區域性|1|0|Q19|—|—|
 |temporal locality|時間區域性|1|0|Q19|—|—|
+|fixed|固定的|1|0|Q20|—|—|
+|can be placed|可以被放置、可以放入|1|0|Q20|—|—|
+|fully associative cache|全相聯式快取|1|0|Q20|—|—|
+|direct mapped cache|直接映射式快取|1|0|Q20|—|—|
+|set-associative cache|組相聯式快取|1|0|Q20|—|—|
+|multi-level cache|多層次快取|1|0|Q20|—|—|
