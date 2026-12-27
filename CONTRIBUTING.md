@@ -9,3 +9,8 @@
 3. 直接核對過的英文填入「原卷題號」，教學整理填入「筆記題號」，各題號以「、」分隔，無資料填「—」。同題兩欄皆有時只計一次。無題號的通用讀題寫在「補充」。請勿把筆記詞彙當成原卷用字。
 4. 新增試卷或擴大範圍時，更新 sync_vocabulary.py 的 PAPERS 清單與分卷說明。執行 `python3 sync_vocabulary.py` 重算所有分卷及全庫，再執行 `python3 sync_vocabulary.py --check`。同步前檢查差異，避免舊詞或來源遺失。無法執行時依相同規則核算。
 5. 收錄題數取不同「試卷＋題號」的聯集。重複次數為收錄題數減一，最低為零。原卷題數只看原卷欄。涵蓋卷數按有題號的不同試卷計算。以上均不代表答題次數或熟練度。
+
+## 系統分類與易混淆詞
+
+- 把新詞依考題中的主要用法加入 vocabulary_topics.json，每個詞只選一個主題。可在 VOCABULARY_COMPARE.md 補充跨領域含義、同義詞與易混淆詞，對照例句不列入詞頻。
+- 執行 python3 sync_vocabulary.py 後檢查 VOCABULARY_BY_TOPIC.md 的待分類區，再執行 python3 sync_vocabulary.py --check。分類表直接沿用總表的來源與次數，不另行計數。

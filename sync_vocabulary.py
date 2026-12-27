@@ -1,11 +1,13 @@
 """從各卷的原卷與筆記題號重建單字表。僅需 Python 3.9 以上版本。"""
 import argparse
+import json
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 # 目錄、簡稱、卷名、範圍、題數
 PAPERS = [
+    ("NCHU/112-CO-OS", "興112計", "中興112 計組與作業系統", "Q3–5、Q8、Q10–11、Q15", 7),
     ("NCHU/113-DS-ALGO", "興113資", "中興113 資結與演算法", "A1–20、B1-1 至 B1-6、B2-1 至 B2-2", 28),
     ("NCHU/113-CO-OS", "興113計", "中興113 計組與作業系統", "Q1–19", 19),
     ("NCHU/114-DS-ALGO", "興114資", "中興114 資結與演算法", "P1-1 至 P1-20、P2-1 至 P2-6", 26),
@@ -18,6 +20,39 @@ PAPERS = [
 
 def parse_ids(value):
     return set() if value == "—" else set(value.split("、"))
+
+
+def topic_view(rows):
+    """分類只控制顯示順序，所有統計和釋義沿用總表。"""
+    groups = json.loads((ROOT / "vocabulary_topics.json").read_text(encoding="utf-8"))
+    index, sections, mapped = [], [], set()
+    pos = {row[3]: i for i, row in enumerate(rows)}
+    for system, topics in groups.items():
+        links, parts, total = [], [], 0
+        for title, words in topics.items():
+            keys = [" ".join(w.casefold().split()) for w in words]
+            for k in keys:
+                if k not in pos or k in mapped:
+                    raise ValueError(f"請核對分類中的重複詞或失效詞 {k}")
+                mapped.add(k)
+            total += len(keys)
+            links.append(f"[{title}](#{title})")
+            parts.extend([f"### {title}", "", "|英文|中文|收錄題數|重複次數|涵蓋卷數|原卷題數|來源卷|",
+                          "|---|---|---:|---:|---:|---:|---|"])
+            parts.extend(rows[pos[k]][-1] for k in sorted(keys, key=pos.get))
+            parts.extend(["", "[回分類目錄](#分類目錄)", ""])
+        index.append(f"|[{system}](#{system})|{total}|" + "、".join(links) + "|")
+        sections.extend([f"## {system}", ""] + parts)
+    missing = [r[-1] for r in rows if r[3] not in mapped]
+    if missing:
+        index.append(f"|[待分類](#待分類)|{len(missing)}|新詞待歸類|")
+        sections.extend(["## 待分類", "", "|英文|中文|收錄題數|重複次數|涵蓋卷數|原卷題數|來源卷|",
+                         "|---|---|---:|---:|---:|---:|---|"] + missing + [""])
+    return "\n".join(["# 資工考試單字｜按系統與題型", "",
+        "[易混淆詞對照](VOCABULARY_COMPARE.md) · [原始頻率表及分卷題號](VOCABULARY.md)", "",
+        f"{len(rows)} 個詞條 · {len(groups)} 大類 · {sum(map(len,groups.values()))} 個主題。每個詞只歸一次，跨領域用法見對照表。", "",
+        "各組先列收錄題數較高的詞。收錄合併原卷和筆記，同題去重，重複次數扣掉首次。原卷題數僅計已辨識的試題文字。", "",
+        "## 分類目錄", "", "|領域|詞數|點選主題跳到對應詞表|", "|---|---:|---|", *index, "", *sections])
 
 
 def build():
@@ -65,6 +100,7 @@ def build():
     header = [
         "# 資工考試累積單字集", "",
         f"共 **{len(terms)}** 個單字與片語，涵蓋 **{len(PAPERS)}** 份試卷的 **{sum(p[4] for p in PAPERS)}** 題。其中 **{sum(r[0]>1 for r in rows)}** 個詞收錄於兩題以上，**{sum(r[1]>1 for r in rows)}** 個詞跨卷出現。", "",
+        "[按系統與題型讀單字](VOCABULARY_BY_TOPIC.md) · [易混淆詞對照](VOCABULARY_COMPARE.md) · [查分卷題號](#分卷查題號)", "",
         "依重複次數由高到低排列。找特定單字可使用頁面搜尋，查題號請點下方分卷連結。", "",
         "- **收錄題數** 合併原卷和筆記的題號。同一題出現多次、同時收在兩處或重做都只計一次。每題共用的條件歸入各適用題號。",
         "- **重複次數** 扣掉第一次。例如收錄在 3 題，重複 2 次。無題號的通用讀題保留於分卷，不增加題數或卷數。",
@@ -74,6 +110,7 @@ def build():
         "## 單字與片語", "", "|英文|中文|收錄題數|重複次數|涵蓋卷數|原卷題數|來源卷|", "|---|---|---:|---:|---:|---:|---|",
     ]
     outputs[ROOT / "VOCABULARY.md"] = "\n".join(header + [r[-1] for r in rows])+"\n"
+    outputs[ROOT / "VOCABULARY_BY_TOPIC.md"] = topic_view(rows)
     return outputs
 
 
