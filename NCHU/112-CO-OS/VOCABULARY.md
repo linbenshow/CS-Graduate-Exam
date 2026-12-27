@@ -51,5 +51,16 @@
 |critical|關鍵的、臨界的|Q8|1|0|
 |mutually|互相地、彼此|Q8|1|0|
 |condition|條件、狀態|Q8|1|0|
+|semaphore|號誌（信號量）|Q10|1|0|
+|synchronization|同步|Q10|1|0|
+|mechanism|機制|Q10|1|0|
+|during|在……期間|Q10|1|0|
+|ahead|在前方、提前|Q10|1|0|
+|behind|在後方、已經過的位置|Q10|1|0|
+|sequential|循序的、依序的|Q10|1|0|
+|synchronization mechanism|同步機制|Q10|1|0|
+|read ahead|預讀、提前讀取後續資料|Q10|1|0|
+|free behind|釋放已讀過的區塊所占的快取空間|Q10|1|0|
+|sequential accesses|循序存取|Q10|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
