@@ -80,5 +80,8 @@
 |capacity|容量|Q15|1|0|
 |caused|造成（cause 的過去式或過去分詞）|Q15|1|0|
 |caused by|由……造成|Q15|1|0|
+|left shift|位元左移|Q15|1|0|
+|power|冪、次方（數學）|Q15|1|0|
+|a power of 2|2 的某個次方，如 2³ = 8|Q15|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
