@@ -30,7 +30,7 @@
 |often kept|通常存放、經常被保留|Q5|1|0|
 |translation look-aside buffer|位址轉譯快取（TLB）|Q5|1|0|
 |bypass|繞過|Q5|1|0|
-|increase|增加|Q5|1|0|
+|increase|增加|Q5、Q11|2|1|
 |context switch time|上下文切換所需的時間|Q5|1|0|
 |since|因為（本句表原因）|Q5|1|0|
 |restored|還原、恢復|Q5|1|0|
@@ -62,5 +62,16 @@
 |read ahead|預讀、提前讀取後續資料|Q10|1|0|
 |free behind|釋放已讀過的區塊所占的快取空間|Q10|1|0|
 |sequential accesses|循序存取|Q10|1|0|
+|polling|輪詢|Q11|1|0|
+|interrupts|中斷（本題指硬體中斷）|Q11|1|0|
+|may|可能|Q11|1|0|
+|cache miss rates|快取未命中率|Q11|1|0|
+|comparing with|與……相比（原卷用語，常寫 compared with）|Q11|1|0|
+|upon|當……發生時|Q11|1|0|
+|execute|執行|Q11|1|0|
+|interrupt service routine|中斷服務常式（ISR）|Q11|1|0|
+|scheduler|排程器|Q11|1|0|
+|as a result|因此、結果|Q11|1|0|
+|re-populate|重新填入、重新載入快取|Q11|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
