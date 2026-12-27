@@ -73,5 +73,12 @@
 |scheduler|排程器|Q11|1|0|
 |as a result|因此、結果|Q11|1|0|
 |re-populate|重新填入、重新載入快取|Q11|1|0|
+|improves|改善、提升|Q15|1|0|
+|throughput|吞吐量，單位時間完成的工作量|Q15|1|0|
+|forwarding|資料轉送（原形 forward）|Q15|1|0|
+|resolves|解決、化解|Q15|1|0|
+|capacity|容量|Q15|1|0|
+|caused|造成（cause 的過去式或過去分詞）|Q15|1|0|
+|caused by|由……造成|Q15|1|0|
 
 Q3 的 an explicit request to the kernel made via a software interrupt 中，made via a software interrupt 修飾 request，表示「透過軟體中斷向核心提出的明確請求」。
