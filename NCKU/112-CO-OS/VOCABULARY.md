@@ -1,11 +1,13 @@
 # 成大112 計算機組織與系統單字集
 
-[回全庫單字集](../../VOCABULARY.md) · 原卷第 1–2 頁，第一大題第 1–10 小題。同一題只計一次。
+[回全庫單字集](../../VOCABULARY.md) · 原卷第 1–2、4 頁，第一大題第 1–10 小題及第五大題 5(1)。同一題只計一次。
 
 - Q2 的 each of which 指前面的 partitions。Q4 的 cache 是動詞。
 - Q5 的 kept in memory 修飾緊鄰的名詞。Q6 的 yet rarely 是「卻很少」。
 - Q8 的 by 接方法。Q9 的 waiting on that object 修飾 threads，to ready state 表示移到哪個狀態。
 - Q10 的 without first releasing 是「未先釋放」，a second time 表示「再一次」。
+
+- 5(1) 的 what hardware resources 問硬體種類，should be added 表示應新增，to buffer 表示用途。
 
 |英文|中文|收錄題數|重複次數|原卷題號|筆記題號|補充|
 |---|---|---:|---:|---|---|---|
@@ -14,6 +16,7 @@
 |only|僅限|4|3|Q2、Q3、Q7、Q10|—|—|
 |access|存取|3|2|Q1、Q2、Q5|—|—|
 |which one of the following|下列哪一個|3|2|Q1、Q2、Q3|—|—|
+|between|在……之間|2|1|Q6、5(1)|—|—|
 |can be|可以被、可能是|2|1|Q3、Q8|—|—|
 |correct|正確的|2|1|Q1、Q3|—|—|
 |different|不同的|2|1|Q2、Q8|—|—|
@@ -28,6 +31,7 @@
 |a given number of|指定數量的|1|0|Q3|—|—|
 |a second time|再一次|1|0|Q10|—|—|
 |acquire|取得|1|0|Q10|—|—|
+|across|跨越|1|0|5(1)|—|—|
 |actual|實際的|1|0|Q5|—|—|
 |algorithms|演算法|1|0|Q7|—|—|
 |allocation|已配置資源、配置（名詞）|1|0|Q3|—|—|
@@ -39,10 +43,10 @@
 |average|平均|1|0|Q7|—|—|
 |average seek time|平均尋道時間|1|0|Q7|—|—|
 |be comprised of|由…組成|1|0|Q6|—|—|
-|between|在……之間|1|0|Q6|—|—|
 |block number|區塊編號|1|0|Q3|—|—|
 |both|兩者皆|1|0|Q4|—|—|
 |buffer caching|緩衝快取|1|0|Q4|—|—|
+|build|建構|1|0|5(1)|—|—|
 |cache|快取|1|0|Q4|—|—|
 |can be handled by|可透過…處理|1|0|Q8|—|—|
 |capability-based protection|以權能為基礎的保護|1|0|Q1|—|—|
@@ -56,6 +60,8 @@
 |current|目前的|1|0|Q2|—|—|
 |current sessions|目前的工作階段|1|0|Q2|—|—|
 |data transfer rate|資料傳輸速率|1|0|Q6|—|—|
+|datapath|資料路徑|1|0|5(1)|—|—|
+|design|設計|1|0|5(1)|—|—|
 |disable|停用|1|0|Q10|—|—|
 |disclose|揭露|1|0|Q7|—|—|
 |disk block caching|磁碟區塊快取|1|0|Q4|—|—|
@@ -87,9 +93,13 @@
 |greater than one|大於一|1|0|Q9|—|—|
 |grouping|分組法|1|0|Q3|—|—|
 |hardware controller|硬體控制器|1|0|Q6|—|—|
+|hardware resources|硬體資源|1|0|5(1)|—|—|
 |hold|保存、持有|1|0|Q8|—|—|
 |host|主機|1|0|Q6|—|—|
+|identified|已標示的|1|0|5(1)|—|—|
+|image below|下圖|1|0|5(1)|—|—|
 |in advance|事先|1|0|Q8|—|—|
+|in order to|為了|1|0|5(1)|—|—|
 |in the form of|以…的形式|1|0|Q1|—|—|
 |incorporating|納入、加入|1|0|Q8|—|—|
 |increases|增加|1|0|Q1|—|—|
@@ -137,6 +147,8 @@
 |page fault|缺頁|1|0|Q8|—|—|
 |partitions|分割區|1|0|Q2|—|—|
 |physical location|實體位置|1|0|Q7|—|—|
+|pipeline stages|管線階段|1|0|5(1)|—|—|
+|pipelined CPU|管線化處理器|1|0|5(1)|—|—|
 |pointers|指標|1|0|Q5|—|—|
 |points to|指向|1|0|Q5|—|—|
 |polling|輪詢|1|0|Q6|—|—|
@@ -169,10 +181,14 @@
 |sequential access|循序存取|1|0|Q5|—|—|
 |session semantics|工作階段語意|1|0|Q2|—|—|
 |short durations|短時間|1|0|Q10|—|—|
+|should be added|應該新增|1|0|5(1)|—|—|
+|shows|顯示|1|0|5(1)|—|—|
 |signaled|已發出訊號的狀態|1|0|Q9|—|—|
 |single processor machines|單處理器機器|1|0|Q10|—|—|
+|single-cycle|單週期的|1|0|5(1)|—|—|
 |so that|使得、以便|1|0|Q10|—|—|
 |spinlocks|自旋鎖|1|0|Q10|—|—|
+|stages|階段|1|0|5(1)|—|—|
 |storage devices|儲存裝置|1|0|Q3|—|—|
 |structures|結構|1|0|Q3|—|—|
 |superusers|超級使用者|1|0|Q1|—|—|
@@ -180,13 +196,16 @@
 |system|系統、聯立式|1|0|Q2|—|—|
 |temporary registers|暫時使用的暫存器|1|0|Q8|—|—|
 |terminating|終止|1|0|Q8|—|—|
+|the required data|所需的資料|1|0|5(1)|—|—|
 |the same level of protection|相同程度的保護|1|0|Q1|—|—|
 |thread|執行緒|1|0|Q10|—|—|
 |threads|執行緒|1|0|Q9|—|—|
+|to buffer|用來暫存|1|0|5(1)|—|—|
 |to cache|用來快取|1|0|Q4|—|—|
 |true|正確的、為真|1|0|Q10|—|—|
 |unified virtual memory|統一虛擬記憶體|1|0|Q4|—|—|
 |unmounted|未掛載的|1|0|Q2|—|—|
+|version|版本|1|0|5(1)|—|—|
 |waiting on|等待…|1|0|Q9|—|—|
 |which of the following|下列何者|1|0|Q10|—|—|
 |while|而、同時|1|0|Q5|—|—|
